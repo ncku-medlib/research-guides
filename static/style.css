@@ -11,7 +11,7 @@
 [data-flower=mono][data-theme=navy]{--m:#6f9fdc}[data-flower=mono][data-theme=lake]{--m:#4fc0cc}[data-flower=mono][data-theme=sky]{--m:#5aa6e8}[data-flower=mono][data-theme=mist]{--m:#8fb0cd}
 :root{--soft:#596079;--line:#e3e6f0;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:150px;-webkit-text-size-adjust:100%}
+html{overflow-y:scroll;scroll-padding-top:150px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-wrap:break-word}
 :lang(en){line-height:1.6}
 a{color:var(--main);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
@@ -77,8 +77,8 @@ article .lead summary{display:inline-flex;align-items:center;gap:8px;min-height:
 .jump{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 20px;font-size:16px}.jump a{color:var(--main)}
 /* 頁籤：選中為白底主色上緣，和左側選單的主色底分出層次 */
 .tabs{display:flex;gap:6px;align-items:flex-end}
-.tabs a{display:flex;align-items:center;justify-content:center;min-height:50px;padding:6px 20px 8px;border-top:4px solid transparent;text-align:center;color:inherit;font-weight:500;line-height:1.35;text-decoration:none;background:color-mix(in srgb,var(--main) 13%,#fff);border-radius:14px 14px 0 0;transition:background .15s}
-.tabs a:hover{background:color-mix(in srgb,var(--main) 25%,#fff)}.tabs [aria-current]{color:var(--main);background:#fff!important;border-top-color:var(--main);font-weight:700;box-shadow:0 -4px 14px #1f24500d}.tabs a:focus-visible{outline:2px solid var(--main);outline-offset:-6px;border-radius:14px 14px 0 0}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:50px;padding:6px 20px 8px;border-top:4px solid transparent;text-align:center;color:inherit;font-weight:500;line-height:1.35;text-decoration:none;background:color-mix(in srgb,var(--main) 13%,#fff);border-radius:14px 14px 0 0;transition:background .15s}
+.tabs a::after{content:attr(data-t);height:0;overflow:hidden;visibility:hidden;font-weight:700}.tabs a:hover{background:color-mix(in srgb,var(--main) 25%,#fff)}.tabs [aria-current]{color:var(--main);background:#fff!important;border-top-color:var(--main);font-weight:700;box-shadow:0 -4px 14px #1f24500d}.tabs a:focus-visible{outline:2px solid var(--main);outline-offset:-6px;border-radius:14px 14px 0 0}
 article .tabs~.box{border-radius:0 0 22px 22px}.js .tabbed [data-sec]>h2:not(:has(a)){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.js .tabbed [data-sec]>h2:not(:has(a))+*{margin-top:0}
 article .box{padding:26px 32px;margin-bottom:20px}.js .tabbed [data-sec]:not(.on){display:none}
 article .box>:first-child{margin-top:0}article .box>:last-child{margin-bottom:0}

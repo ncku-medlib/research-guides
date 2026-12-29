@@ -36,16 +36,37 @@
   const secs = [...document.querySelectorAll('.tabbed [data-sec]')], tabs = [...document.querySelectorAll('.tabs a')];
   // 第一次切到另一個頁籤時收起介紹；之後由讀者自己開合
   let lead = document.querySelector('details.lead');
-  const show = id => {
+  const fold = (d, moved) => {
+    const from = d.offsetHeight, y = scrollY; d.open = false;
+    const gap = from - d.offsetHeight;
+    // 已往下捲：直接收起，由 keep 補回捲動量，畫面不動；在頁首：慢慢收起
+    if (!moved || y >= gap || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    d.open = true; d.style.overflow = 'hidden';
+    d.animate({ height: [from + 'px', from - gap + 'px'] }, { duration: 260, easing: 'ease-out' }).onfinish = () => { d.open = false; d.style.overflow = ''; };
+  };
+  // 切換後讓頁籤列停在畫面上原來的高度；內容變短時補足高度，避免捲動位置跳掉
+  const keep = change => {
+    const row = tabs[0].parentNode, art = row.parentNode, top = row.getBoundingClientRect().top;
+    if (!scrollY) { art.style.minHeight = ''; change(); return; }
+    art.style.minHeight = ''; change();
+    const want = Math.max(0, Math.round(row.getBoundingClientRect().top + scrollY - top));
+    for (let i = 0; i < 4; i++) {
+      scrollTo(0, want);
+      const lack = want - scrollY;
+      if (lack < 1) break;
+      art.style.minHeight = art.offsetHeight + Math.max(lack, innerHeight - art.getBoundingClientRect().bottom) + 'px';
+    }
+  };
+  const show = (id, moved) => {
     const target = id ? document.getElementById(id) : null, sec = target?.closest('.tabbed [data-sec]');
     if (!sec) return;
-    if (lead && !sec.classList.contains('on')) { lead.open = false; lead = null; }
+    if (lead && !sec.classList.contains('on')) { fold(lead, moved); lead = null; }
     secs.forEach(s => s.classList.toggle('on', s === sec));
     tabs.forEach(t => (t.hash === '#' + sec.dataset.sec ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
     if (target.tagName !== 'H2') target.scrollIntoView();
   };
   const fromHash = () => show(decodeURIComponent(location.hash.slice(1)));
-  tabs.forEach(t => t.addEventListener('click', e => { e.preventDefault(); history.pushState(null, '', t.hash); fromHash(); }));
+  tabs.forEach(t => t.addEventListener('click', e => { e.preventDefault(); history.pushState(null, '', t.hash); keep(() => show(decodeURIComponent(t.hash.slice(1)), true)); }));
   addEventListener('hashchange', fromHash);
   addEventListener('popstate', () => (location.hash ? fromHash() : secs[0] && show(secs[0].dataset.sec)));
   fromHash();
