@@ -1,0 +1,277 @@
+{
+  "theme": "indigo",
+  "flower": "mono",
+  "analytics": {
+    "enabled": false,
+    "id": "G-DKETQN1J1J"
+  },
+  "languages": {
+    "zh": {
+      "htmlLang": "zh-Hant-TW",
+      "name": "中文",
+      "siteTitle": "研究週期指引",
+      "org": "成功大學崑巖醫學圖書分館",
+      "intro": "呈現各階段適合之服務指引，含搜尋探勘、資料分析、論文寫作、投稿出版、學術傳播及評估成果等。",
+      "featured": {
+        "title": "快覽七個最強研究加料",
+        "url": "https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=%E9%86%AB%E5%88%86%E9%A4%A8_%E6%9C%80%E5%BC%B7%E7%A0%94%E7%A9%B6%E5%8A%A0%E6%96%99.pdf"
+      },
+      "ui": {
+        "search": "搜尋指引",
+        "searchHint": "例如：EndNote、H-index、掠奪性期刊",
+        "noResults": "找不到相關指引，換個關鍵字試試。",
+        "menu": "選單",
+        "home": "首頁",
+        "onThisPage": "本頁內容",
+        "inThisStage": "本階段指引",
+        "skip": "跳到主要內容",
+        "external": "（另開新視窗）",
+        "switchTo": "English",
+        "switchHome": "本頁沒有英文版，前往英文首頁",
+        "stages": "研究階段",
+        "top": "回頁首",
+        "all": "查看全部 {n} 項",
+        "sections": "本頁分頁"
+      },
+      "stages": [
+        {
+          "page": "search",
+          "items": [
+            "topic-exploration",
+            "systematic-review",
+            {
+              "title": "SR x EBM Happy SearchHen 搜尋策略生成雞",
+              "url": "https://sunfloraf-sketch.github.io/sr-ebm-happy-searchhen/?lang=zh"
+            },
+            "sr-with-ai",
+            "full-text",
+            "medical-databases",
+            "ebm-databases",
+            "citation-databases",
+            "chinese-databases",
+            "search-syntax"
+          ]
+        },
+        {
+          "page": "analysis",
+          "items": [
+            "statistical-software",
+            "sr-software"
+          ]
+        },
+        {
+          "page": "writing",
+          "items": [
+            "reference-managers",
+            "endnote-faq",
+            "citation-styles",
+            "journal-abbreviations",
+            "originality-check"
+          ]
+        },
+        {
+          "page": "publishing",
+          "items": [
+            "institutional-policy",
+            "verification-checklist",
+            "journal-whitelist",
+            "predatory-journals",
+            "oa-subsidy",
+            "journal-finder",
+            "author-instructions",
+            "related-resources",
+            {
+              "title": "投稿懶人包講義",
+              "url": "https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=20230609_JournalSubmit.pdf"
+            },
+            {
+              "title": "投稿懶人包錄影",
+              "url": "https://ge.ncku.edu.tw/mod/hvp/view.php?id=15916"
+            }
+          ]
+        },
+        {
+          "page": "promotion",
+          "items": [
+            "researcher-profiles",
+            "academic-social",
+            "institutional-repository"
+          ]
+        },
+        {
+          "page": "assessment",
+          "items": [
+            "publication-metrics",
+            "h-index",
+            "fwci",
+            "cnci",
+            {
+              "title": "研究影響力分析服務",
+              "url": "https://www.lib.ncku.edu.tw/using/activities/research/analysis.php"
+            },
+            {
+              "title": "學術指標",
+              "url": "https://www.lib.ncku.edu.tw/using/activities/research/academic_indicators.php"
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "page": "faq",
+        "items": [
+          "word-smart-quotes",
+          "word-find-replace-mac",
+          "database-email"
+        ]
+      },
+      "asides": [
+        {
+          "pages": [
+            "reference-managers",
+            "endnote-faq",
+            "citation-styles"
+          ],
+          "title": "求客製格式！",
+          "text": "請將期刊名稱與期刊網址寄給醫圖，大約需要1-3個工作天。",
+          "button": "寄信給醫圖",
+          "url": "mailto:medref@libmail.lib.ncku.edu.tw"
+        }
+      ],
+      "ringTitle": [
+        "研究週期指引"
+      ]
+    },
+    "en": {
+      "htmlLang": "en",
+      "name": "English",
+      "siteTitle": "NCKU Med Lib Research Guides",
+      "org": "NCKU Medical Library",
+      "intro": "",
+      "help": {
+        "title": "What we can help",
+        "items": [
+          "Library Instruction Courses",
+          "Research Consultations",
+          "Turnitin - Plagiarism Checker",
+          "EndNote - Reference Manager",
+          "Journal Article Submission Guideline – Journal Citation Reports (JCR) & Predatory Publishers"
+        ],
+        "contactTitle": "Contact Us",
+        "contact": "Walk-in or Messenger on homepage (Weekday 8:00-12:00. 13:00-17:00)"
+      },
+      "ui": {
+        "search": "Search the guides",
+        "searchHint": "Try EndNote, H-index, predatory",
+        "noResults": "No guides match. Try another keyword.",
+        "menu": "Menu",
+        "home": "Home",
+        "onThisPage": "On this page",
+        "inThisStage": "Guides in this stage",
+        "skip": "Skip to main content",
+        "external": "(opens in a new window)",
+        "switchTo": "中文",
+        "switchHome": "This page has no Chinese version. Go to the Chinese home page",
+        "stages": "Research stages",
+        "top": "Back to top",
+        "all": "View all {n}",
+        "sections": "Page sections"
+      },
+      "stages": [
+        {
+          "page": "search",
+          "items": [
+            "topic-exploration",
+            "systematic-review",
+            {
+              "title": "SR / EBM Happy SearchHen",
+              "url": "https://sunfloraf-sketch.github.io/sr-ebm-happy-searchhen/"
+            },
+            "sr-with-ai",
+            "full-text",
+            "medical-databases",
+            "ebm-databases",
+            "citation-databases"
+          ]
+        },
+        {
+          "page": "analysis",
+          "items": [
+            "statistical-software",
+            "sr-software"
+          ]
+        },
+        {
+          "page": "writing",
+          "items": [
+            "reference-managers",
+            "citation-styles",
+            "journal-abbreviations",
+            "originality-check"
+          ]
+        },
+        {
+          "page": "publishing",
+          "items": [
+            "institutional-policy",
+            "journal-whitelist",
+            "predatory-journals",
+            "verification-checklist",
+            "oa-subsidy",
+            "journal-finder",
+            "author-instructions"
+          ]
+        },
+        {
+          "page": "promotion",
+          "items": [
+            "researcher-profiles",
+            "academic-social",
+            "institutional-repository"
+          ]
+        },
+        {
+          "page": "assessment",
+          "items": [
+            "publication-metrics",
+            "h-index",
+            "fwci",
+            "cnci",
+            {
+              "title": "研究影響力分析服務",
+              "url": "https://www.lib.ncku.edu.tw/using/activities/research/analysis.php"
+            },
+            {
+              "title": "學術指標",
+              "url": "https://www.lib.ncku.edu.tw/using/activities/research/academic_indicators.php"
+            }
+          ]
+        }
+      ],
+      "faq": {
+        "page": "faq",
+        "items": []
+      },
+      "asides": [
+        {
+          "pages": [
+            "reference-managers",
+            "citation-styles"
+          ],
+          "title": "Request for Custom Formats!",
+          "text": "Please send the journal name and URL to the Medical Library. It may take about 1-3 working days.",
+          "button": "Email the library",
+          "url": "mailto:medref@libmail.lib.ncku.edu.tw"
+        },
+        {
+          "pages": "*",
+          "title": "Contact Us",
+          "text": "Walk-in or Messenger on homepage (Weekday 8:00-12:00. 13:00-17:00)"
+        }
+      ],
+      "ringTitle": [
+        "NCKU Med Lib",
+        "Research Guides"
+      ]
+    }
+  }
+}

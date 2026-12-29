@@ -1,0 +1,10 @@
+{
+  "name": "research-guides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  },
+  "dependencies": { "markdown-it": "14.1.0" }
+}

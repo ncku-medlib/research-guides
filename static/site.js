@@ -1,0 +1,54 @@
+{
+  const q = document.getElementById('q'), hits = document.getElementById('hits');
+  const el = (t, c, s) => { const e = document.createElement(t); if (c) e.className = c; if (s) e.textContent = s; return e; };
+  const run = () => {
+    const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    hits.replaceChildren(); hits.hidden = !words.length;
+    if (!words.length) return;
+    const found = (window.INDEX || []).map(p => {
+      const t = p.t.toLowerCase(), x = p.x.toLowerCase(), heads = p.h.filter(h => words.every(w => h[1].toLowerCase().includes(w)));
+      if (!words.every(w => t.includes(w) || x.includes(w))) return null;
+      const score = (words.every(w => t.includes(w)) ? 100 : 0) + (heads.length ? 30 : 0) + Math.min(20, x.split(words[0]).length);
+      return { p, score, head: heads[0], at: x.indexOf(words[0]) };
+    }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 12);
+    if (!found.length) hits.append(el('p', '', hits.dataset.none));
+    for (const { p, head, at } of found) {
+      const a = el('a'); a.href = p.u + (head ? '#' + head[0] : '');
+      a.append(el('b', '', p.t), el('small', '', p.g));
+      if (at >= 0) a.append(el('span', '', (at > 20 ? '…' : '') + p.x.slice(Math.max(0, at - 20), at + 70)));
+      hits.append(a);
+    }
+  };
+  q.addEventListener('input', run);
+  q.addEventListener('focus', run);
+  document.addEventListener('click', e => { if (!e.target.closest('.find,[data-find]')) hits.hidden = true; });
+  document.querySelector('.find').addEventListener('keydown', e => {
+    const all = [...hits.querySelectorAll('a')], i = all.indexOf(document.activeElement);
+    if (e.key === 'Escape') { hits.hidden = true; }
+    else if (e.key === 'ArrowDown' && all.length) { e.preventDefault(); all[Math.min(i + 1, all.length - 1)].focus(); }
+    else if (e.key === 'ArrowUp' && i >= 0) { e.preventDefault(); (all[i - 1] || q).focus(); }
+    else if (e.key === 'Enter' && e.target === q && all.length && !e.isComposing) all[0].click();
+  });
+  document.querySelector('[data-find]')?.addEventListener('click', () => { scrollTo(0, 0); q.focus(); });
+  // 分頁籤：一次只顯示一節；網址帶 #段落 時自動切到該節
+  const secs = [...document.querySelectorAll('.tabbed [data-sec]')], tabs = [...document.querySelectorAll('.chips.tabs a')];
+  const show = id => {
+    const target = id ? document.getElementById(id) : null, sec = target?.closest('.tabbed [data-sec]');
+    if (!sec) return;
+    secs.forEach(s => s.classList.toggle('on', s === sec));
+    tabs.forEach(t => (t.hash === '#' + sec.dataset.sec ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
+    if (target.tagName !== 'H2') target.scrollIntoView();
+  };
+  const fromHash = () => show(decodeURIComponent(location.hash.slice(1)));
+  tabs.forEach(t => t.addEventListener('click', e => { e.preventDefault(); history.pushState(null, '', t.hash); fromHash(); }));
+  addEventListener('hashchange', fromHash);
+  addEventListener('popstate', () => (location.hash ? fromHash() : secs[0] && show(secs[0].dataset.sec)));
+  fromHash();
+  hits.addEventListener('click', () => { hits.hidden = true; });
+  // 大螢幕展開側欄；手機把目前階段捲到看得見的位置
+  const wide = matchMedia('(min-width:960px)');
+  const sync = () => document.querySelectorAll('.side').forEach(d => { d.open = wide.matches || 'open' in d.dataset; });
+  wide.addEventListener('change', sync); sync();
+  const bar = document.querySelector('.stagebar'), on = bar?.querySelector('.on');
+  if (on) bar.scrollLeft = on.offsetLeft - 20;
+}

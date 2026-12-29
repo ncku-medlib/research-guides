@@ -1,0 +1,50 @@
+# 編輯後台 Pages CMS（https://app.pagescms.org）的設定
+media:
+  - name: images
+    label: 圖片
+    input: static/img
+    output: ../../static/img
+    categories: [image]
+    rename: safe
+content:
+  - name: zh
+    label: 中文頁面
+    type: collection
+    path: content/zh
+    filename: "{primary}.md"
+    # 新增、刪除、改檔名要同時改選單，由管理者處理
+    operations: false
+    view:
+      fields: [title]
+      primary: title
+    fields: &page
+      - name: title
+        label: 頁面標題
+        type: string
+        required: true
+      - name: layout
+        label: 分頁籤
+        description: 選 tabs 時，每個「##」標題會變成一個分頁
+        type: select
+        options:
+          values: [tabs]
+      - name: body
+        label: 內文
+        type: code
+        options:
+          format: markdown
+  - name: en
+    label: English pages
+    type: collection
+    path: content/en
+    filename: "{primary}.md"
+    operations: false
+    view:
+      fields: [title]
+      primary: title
+    fields: *page
+settings:
+  content:
+    merge: true
+  commit:
+    identity: user
