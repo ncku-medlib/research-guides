@@ -214,7 +214,7 @@ function place(k, w, textH) {
   for (let x = cx - 90; x <= cx + 90; x += 3) for (let y = cy - 90; y <= cy + 90; y += 3) {
     let m = Infinity;
     for (const [l, t, r, b] of rects) {
-      m = Math.min(m, Math.hypot(Math.max(x + l - no[0], 0, no[0] - x - r), Math.max(y + t - no[1], 0, no[1] - y - b)) - 17);
+      m = Math.min(m, Math.hypot(Math.max(x + l - no[0], 0, no[0] - x - r), Math.max(y + t - no[1], 0, no[1] - y - b)) - 20);
       for (const p of [[l, t], [r, t], [l, b], [r, b]]) if (m > best[0]) m = Math.min(m, clearance([x + p[0], y + p[1]], g));
     }
     if (m > best[0]) best = [m, x, y];
@@ -222,15 +222,15 @@ function place(k, w, textH) {
   return { x: best[1], top: best[2] - h / 2, no };
 }
 function flower(lang) {
-  const L = site.languages[lang], f = n => +n.toFixed(1), zh = lang === 'zh', size = zh ? 34 : 28, lh = zh ? 38 : 30;
+  const L = site.languages[lang], f = n => +n.toFixed(1), zh = lang === 'zh', size = zh ? 40 : 33, lh = zh ? 44 : 35;
   const width = s => s.length * size * (zh ? 1 : 0.54);
   const [m, ...c] = PETAL.map(p => p.join(' ')), d = `M${m}C${c.slice(0, 3).join(' ')}C${c.slice(3).join(' ')}Z`;
   const petals = L.stages.map((g, k) => {
-    const t = pages[lang][g.page].title, lines = width(t) > 150 ? t.split(' ') : [t];
+    const t = pages[lang][g.page].title, lines = width(t) > 200 ? t.split(' ') : [t];
     const p = place(k, Math.max(...lines.map(width)), size + (lines.length - 1) * lh);
-    return `<a href="${stageHref(lang, g)}"><path class="p${k}" transform="rotate(${k * 60})" d="${d}"/><svg class="ic" x="${f(p.x - 52)}" y="${f(p.top - 15)}" width="104" height="104" viewBox="0 0 24 24">${PATHS[g.page]}</svg><text class="nm" font-size="${size}">${lines.map((s, i) => `<tspan x="${f(p.x)}" y="${f(p.top + 96 + size * 0.87 + i * lh)}">${esc(s)}</tspan>`).join('')}</text><circle cx="${f(p.no[0])}" cy="${f(p.no[1])}" r="21"/><text class="no" x="${f(p.no[0])}" y="${f(p.no[1] + 9)}">${k + 1}</text></a>`;
+    return `<a href="${stageHref(lang, g)}"><path class="p${k}" transform="rotate(${k * 60})" d="${d}"/><svg class="ic" x="${f(p.x - 52)}" y="${f(p.top - 15)}" width="104" height="104" viewBox="0 0 24 24">${PATHS[g.page]}</svg><text class="nm" font-size="${size}">${lines.map((s, i) => `<tspan x="${f(p.x)}" y="${f(p.top + 96 + size * 0.87 + i * lh)}">${esc(s)}</tspan>`).join('')}</text><circle cx="${f(p.no[0])}" cy="${f(p.no[1])}" r="24"/><text class="no" x="${f(p.no[0])}" y="${f(p.no[1] + 11)}">${k + 1}</text></a>`;
   }).join('');
-  const mid = L.ringTitle.map((s, i) => `<tspan x="0" dy="${i ? 40 : 0}">${esc(s)}</tspan>`).join('');
+  const mid = L.ringTitle.map((s, i) => `<tspan x="0" dy="${i ? 44 : 0}">${esc(s)}</tspan>`).join('');
   return `<svg class="flower ${lang}" viewBox="-516 -492 1032 984" role="group" aria-label="${esc(L.ui.stages)}">${petals}<text class="mid" x="0" y="${L.ringTitle.length > 1 ? -8 : 16}">${mid}</text></svg>`;
 }
 
