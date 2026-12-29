@@ -17,7 +17,7 @@ title: EndNote FAQ
 
 (2) 執行尋找及取代
 
-\[Win\] 按Ctrl+H；\[Mac\] 需先找到「[進階尋找及取代](word-find-replace-mac.md)」功能
+\[Win\] 按Ctrl+H；\[Mac\] 需先找到「[進階尋找及取代](word-editing.md#find-replace-mac)」功能
 輸入尋找目標:「 {」。即空格+大括弧
 輸入取代為:「{」。即大括弧 。如下圖
 (投稿需求反之時，即將兩項條件互調)

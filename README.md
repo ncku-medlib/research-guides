@@ -14,6 +14,9 @@
 | 整站配色 | `site.json` 的 `theme`：`navy` 深海藍、`lake` 湖水藍、`sky` 天空藍、`mist` 霧灰藍、`indigo` 靛藍 |
 | 首頁六張卡片的順序 | `site.json` 的 `cardOrder`，數字是階段編號（循環花與上方選單維持 1 到 6） |
 | 暫時隱藏某一頁（中英文一起） | `site.json` 的 `hidden`，填檔名；內容檔保留，移除後就會恢復 |
+
+左側選單的分類小標：在 `site.json` 的 `items` 裡加一行 `{ "heading": "文書工具" }`，後面的頁面就會列在這個小標下。
+
 | 頁尾的聯絡電話與 email | `site.json` 的 `contact`，中英文各填一次；留空就不顯示 |
 | 右側協助欄 | `site.json` 的 `asides` |
 | 版面細節 | `static/style.css` |

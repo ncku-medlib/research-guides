@@ -121,9 +121,11 @@
       "faq": {
         "page": "faq",
         "items": [
-          "word-smart-quotes",
-          "word-find-replace-mac",
-          "database-email"
+          { "heading": "常見問答" },
+          "word-editing",
+          "database-email",
+          { "heading": "文書工具" },
+          "pdf67"
         ]
       },
       "asides": [

@@ -1,13 +1,17 @@
 ---
-title: 其他常見問答
+title: 補充問答與工具
 layout: page
 ---
 
-## 文書編輯
+## 常見問答
 
-- [關閉Word智慧引號 (改為直引號)](word-smart-quotes.md)
-- [Word 進階尋找及取代 \[Mac\]](word-find-replace-mac.md)
+- [文書編輯](word-editing.md)
+  - [關閉Word智慧引號 (改為直引號)](word-editing.md#smart-quotes)
+  - [Word 進階尋找及取代 \[Mac\]](word-editing.md#find-replace-mac)
+- [認證信箱](database-email.md)
+  - [醫院信箱無法收到資料庫的認證信](database-email.md)
 
-## 其他
+## 文書工具
 
-- [醫院信箱無法收到資料庫的認證信](database-email.md)
+- [PDF67頁頁順](pdf67.md)
+  - 免安裝的 PDF 整理工具：合併、排序、簽名、頁碼、壓縮

@@ -1,5 +1,5 @@
 ---
-title: 查詢與下載著作清單及指標的步驟
+title: 查詢與下載著作清單及指標
 ---
 
 [點此前往Scival](https://www.scival.com/home)

@@ -1,8 +1,10 @@
 ---
-title: 關閉Word智慧引號 (改為直引號)
+title: 文書編輯
 ---
 
-## for Windows
+## 關閉Word智慧引號 (改為直引號) {#smart-quotes}
+
+### for Windows
 
 1. Word功能表 > 檔案 > 選項
 
@@ -20,7 +22,7 @@ title: 關閉Word智慧引號 (改為直引號)
 
    ![圖示：自動格式設定 > 取代: 將「一般引號」取代為「智慧引號」](../../static/img/word-smart-quotes-4.webp)
 
-## for Mac {#for-mac}
+### for Mac {#for-mac}
 
 1. Word功能表 > 喜好設定
 
@@ -33,3 +35,15 @@ title: 關閉Word智慧引號 (改為直引號)
 3. 取消勾選: 將「一般引號」取代為「智慧引號」
 
    ![圖示：取消勾選: 將「一般引號」取代為「智慧引號」](../../static/img/word-smart-quotes-7.webp)
+
+## Word 進階尋找及取代 [Mac] {#find-replace-mac}
+
+1. 在Word文件右上角的搜尋方塊中，點選放大鏡旁的往下符號，接著點選「取代」
+
+   ![圖示：Word 進階尋找及取代 Mac](../../static/img/word-find-replace-mac-1.webp)
+
+   ![圖示：在Word文件右上角的搜尋方塊中，點選放大鏡旁的往下符號，接著點選「取代」，](../../static/img/word-find-replace-mac-2.webp)
+
+2. 接著，會在文件畫面左側出現「尋找及取代」窗格，請按齒輪符號選取 \[設定\] ，接著點選 \[進階尋找及取代…\]
+
+   ![圖示：接著，會在文件畫面左側出現「尋找及取代」窗格，請按齒輪符號選取 設定 ，接著點選 進階尋找及取代…](../../static/img/word-find-replace-mac-3.webp)
