@@ -79,6 +79,27 @@ title: 系統性回顧研究
 
 ## F A Q {#f-a-q}
 
+- **研究計畫註冊**
+
+1. <strong>SR的研究計畫 (protocol) 可以在哪裡註冊？</strong>
+
+   <details>
+   <summary>點開我看答案</summary>
+
+   建議在開始篩選文獻之前完成註冊，並在論文中寫明註冊平台與編號。常用平台如下：
+
+   | 平台 | 適合的研究 | <span class="nb">費用</span> |
+   |---|---|---|
+   | [PROSPERO](https://www.crd.york.ac.uk/prospero/) | 有健康相關結果的SR。**不收**Scoping Review | <span class="nb">免費</span> |
+   | [OSF](https://osf.io/) | 各學科、各類型的回顧研究，包含Scoping Review | <span class="nb">免費</span> |
+   | [INPLASY](https://inplasy.com/) | 各類型的回顧研究，包含Scoping Review；每份計畫提供DOI | <span class="nb">需付費</span> |
+
+   - 健康相關的SR：優先選PROSPERO
+   - Scoping Review或非健康主題：選OSF
+   - 收件條件、費用與處理時間，請以各平台最新公告為準
+
+   </details>
+
 - **研究資料蒐集 / 資料庫選擇**
 
 1. <strong>做SR的過程發現納入文章中的reference有我要的資料，可以將該篇reference納入嗎？是要以什麼方式納入？</strong>
