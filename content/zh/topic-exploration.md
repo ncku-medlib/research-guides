@@ -28,7 +28,7 @@ title: 研究題材探勘
 
 步驟1. 進入資料庫搜尋文章
 
-![圖示：步驟1. 進入資料庫搜尋文章](../../static/img/topic-exploration-4.webp)
+![圖示：步驟1. 進入資料庫搜尋文章](../../static/img/wos-search-2026.webp)
 
 步驟2. 點選分析結果 (Analyze Results)
 
