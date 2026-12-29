@@ -7,9 +7,6 @@ layout: page
 
 A set of papers is sorted by the number of citations they receive. When the rank and the number of citations are equivalent, that number is taken as the H-index. For example, an H-index of 49 means "there are 49 papers that have been cited at least 49 times each.”
 
-### Calculation Formula
-
-![Illustrated calculation of the H-index](../../static/img/assessment-1.webp)
 
 ## FWCI (Scopus + SciVal)
 
