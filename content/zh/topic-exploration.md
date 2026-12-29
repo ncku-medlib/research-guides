@@ -32,8 +32,8 @@ title: 研究題材探勘
 
 步驟2. 點選分析結果 (Analyze Results)
 
-![圖示：步驟2. 點選分析結果 (Analyze Results)](../../static/img/topic-exploration-5.webp)
+![圖示：步驟2. 點選分析結果 (Analyze Results)](../../static/img/wos-results-2026.webp)
 
 步驟3. 選定出版年代 (Publication Years)分析，並設定視覺效果為長條圖(Visualization: Bar Chart)、顯示結果 (Number of Results)為25
 
-![圖示：步驟3. 選定出版年代 (Publication Years)分析，並設定視覺效果為長條圖(Visualization:](../../static/img/topic-exploration-6.webp)
+![圖示：步驟3. 選定出版年代 (Publication Years)分析，並設定視覺效果為長條圖(Visualization:](../../static/img/wos-analyze-2026.webp)
