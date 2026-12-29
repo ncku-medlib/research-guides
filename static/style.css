@@ -132,3 +132,4 @@ body{display:flex;flex-direction:column;min-height:100vh}footer{margin-top:auto}
 [data-flower=mono] .k0{--k:color-mix(in srgb,var(--m) 26%,#fff)}[data-flower=mono] .k1{--k:color-mix(in srgb,var(--m) 36%,#fff)}
 @media(max-width:820px){.flower{max-width:520px;margin:auto}}
 .js .tabbed h2{scroll-margin-top:70px} /* 由網址直接開到某頁籤時，頁籤列要看得見 */
+mark{background:#ffe08a;color:inherit;border-radius:3px;padding:0 2px}

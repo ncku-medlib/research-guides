@@ -286,7 +286,7 @@ for (const [lang, L] of Object.entries(site.languages)) {
   files[`${lang}/index.html`] = shell(lang, 'index', L.siteTitle, home(lang), 'home');
   const list = Object.values(pages[lang]).filter(p => !isEmptyStage(p));
   for (const p of list) files[`${lang}/${p.slug}.html`] = shell(lang, p.slug, p.title, inner(lang, p), 'page');
-  files[`${lang}/search-index.js`] = `window.INDEX=${JSON.stringify(list.map(p => ({ u: `${p.slug}.html`, t: p.title, g: pages[lang][p.group.page].title, h: p.toc.map(x => [x.id, x.text]), x: p.text }))).replace(/</g, '\\u003c')};`;
+  files[`${lang}/search-index.js`] = `window.INDEX=${JSON.stringify(list.map(p => ({ u: `${p.slug}.html`, t: p.title, g: pages[lang][p.group.page].title, h: p.toc.map(x => [x.id, x.text, strip(p.html.slice(0, p.html.indexOf(` id="${x.id}"`)).replace(/<[^<>]*$/, '')).length]), x: p.text }))).replace(/</g, '\\u003c')};`;
 }
 files['index.html'] = `<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><title>${esc(site.languages.zh.siteTitle)}</title><meta http-equiv="refresh" content="0;url=zh/index.html"><a href="zh/index.html">中文</a> <a href="en/index.html">English</a></html>`;
 

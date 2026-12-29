@@ -14,8 +14,8 @@
     if (!found.length) hits.append(el('p', '', hits.dataset.none));
     for (const { p, head: hit, at } of found) {
       // 內文找到時，跳到該字所在的段落（頁籤會自動切換）
-      const x = p.x.toLowerCase(), head = hit || p.h.filter(h => { const i = x.indexOf(h[1].toLowerCase()); return i >= 0 && i <= at; }).pop();
-      const a = el('a'); a.href = p.u + (head ? '#' + head[0] : '');
+      const head = hit || p.h.filter(h => h[2] <= at).pop();
+      const a = el('a'); a.href = p.u + (!hit && at >= 0 ? '?find=' + encodeURIComponent(words[0]) : '') + (head ? '#' + head[0] : '');
       a.append(el('b', '', p.t), el('small', '', p.g));
       if (at >= 0) a.append(el('span', '', (at > 20 ? '…' : '') + p.x.slice(Math.max(0, at - 20), at + 70)));
       hits.append(a);
@@ -70,6 +70,20 @@
   addEventListener('hashchange', fromHash);
   addEventListener('popstate', () => (location.hash ? fromHash() : secs[0] && show(secs[0].dataset.sec)));
   fromHash();
+  // 從搜尋結果來：捲到找到的那一句並標示，收合的答案自動展開
+  const word = new URLSearchParams(location.search).get('find')?.toLowerCase();
+  if (word) addEventListener('load', () => setTimeout(() => {
+    const from = document.getElementById(decodeURIComponent(location.hash.slice(1))), tree = document.createTreeWalker(document.querySelector('article'), NodeFilter.SHOW_TEXT);
+    for (let n; (n = tree.nextNode());) {
+      const i = n.data.toLowerCase().indexOf(word);
+      if (i < 0 || n.parentElement.closest('.tabs,.crumb') || (from && !(from.compareDocumentPosition(n) & 4))) continue;
+      const r = document.createRange(), m = document.createElement('mark');
+      r.setStart(n, i); r.setEnd(n, i + word.length); r.surroundContents(m);
+      for (let d = m.parentElement; (d = d.closest('details')); d = d.parentElement) if (!m.closest('summary') || m.closest('summary').parentElement !== d) d.open = true;
+      m.scrollIntoView({ block: 'center' });
+      break;
+    }
+  }));
   hits.addEventListener('click', () => { hits.hidden = true; });
   // 大螢幕展開側欄；手機把目前階段捲到看得見的位置
   const wide = matchMedia('(min-width:960px)');
