@@ -39,7 +39,7 @@ AI 回答附了出處，不代表出處真的支持那句話。這個工具是�
 
 各平台的選單名稱與適用方案可能調整，請以平台當下的畫面為準。
 
-操作畫面請見[圖解簡報 (PDF)](../../static/files/AI_Skill_citation_audit_slides.pdf)。
+操作畫面請見[圖解簡報 (PDF)](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=AI%20Skill%20%E9%80%90%E9%A0%85%E6%9F%A5%E6%A0%B8AI%E5%9B%9E%E7%AD%94%E8%88%87%E5%BC%95%E7%94%A8.pdf)。
 
 ### 使用方式
 
