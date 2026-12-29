@@ -154,6 +154,11 @@ title: 系統性回顧研究
 - [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook/current)
 - [Cochrane MECIR](https://community.cochrane.org/mecir-manual)
 
+### 研究設計篩選器
+
+- 量表：[COSMIN](https://www.cosmin.nl/tools/pubmed-search-filters/)
+- 其他研究設計：請見主題一的[研究設計篩選語法](#study-design-filters)
+
 ---
 
 ## 課程 {#sr-courses}
