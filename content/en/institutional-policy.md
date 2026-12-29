@@ -6,7 +6,7 @@ title: Institutional Policy
 
 If a paper submitted for internal review is published in a journal under the College's [Journal Substantive Review (Category 1/2) \[in Chinese\]](https://med.ncku.edu.tw/p/404-1015-256297.php?Lang=zh-tw), the applicant may provide a complete record of the peer review process as a reference for substantive review.
 
-## NCKU Hopital －Scholar Papaer Incentive Award Criteria
+## NCKU Hospital －Scholar Paper Incentive Award Criteria
 
 **Incentive Award Reductions and Implementation Schedule**
 
