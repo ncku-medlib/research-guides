@@ -255,6 +255,7 @@ function logo() {
 
 function home(lang) {
   const L = site.languages[lang], h = L.help, ui = L.ui, MAX = 5;
+  if ([...site.cardOrder].sort().join() !== L.stages.map((_, i) => i + 1).join()) throw new Error('site.json 的 cardOrder 要剛好包含每個階段各一次');
   const card = (g, n) => {
     const more = g.items.length > MAX;
     return `<div class="card k${n}"><h2><a href="${stageHref(lang, g)}"><span class="tile">${icon(g.page)}</span>${esc(pages[lang][g.page].title)}</a></h2><ul>${g.items.slice(0, MAX).map(i => `<li>${link(lang, i)}</li>`).join('')}</ul>${more ? `<details class="all"><summary>${esc(ui.all.replace('{n}', g.items.length))}</summary><ul>${g.items.slice(MAX).map(i => `<li>${link(lang, i)}</li>`).join('')}</ul></details>` : ''}</div>`;
@@ -266,7 +267,7 @@ ${L.intro ? `<p>${esc(L.intro)}</p>` : ''}
 ${finder(ui, true)}
 ${L.featured ? `<a class="feat" href="${esc(L.featured.url)}"${out}>${tail(L.featured.title, L)}</a>` : ''}
 </div>${flower(lang)}${switcher(lang, 'index')}</section>
-<section class="cards">${L.stages.map(card).join('\n')}</section>
+<section class="cards">${site.cardOrder.map(n => card(L.stages[n - 1], n - 1)).join('\n')}</section>
 <section class="more"><div class="box faq"><h2><a href="faq.html">${esc(pages[lang].faq.title)}</a></h2><div class="cols">${pages[lang].faq.html.replace(/<hr>/g, '').replace(/ id="[^"]*"/g, '').split(/(?=<h2)/).filter(strip).map(s => `<div>${s.replace(/<(\/?)h2/g, '<$1h3')}</div>`).join('')}</div></div>
 ${h ? `<div class="box"><h2>${esc(h.title)}</h2><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div><div class="help"><h2>${esc(h.contactTitle)}</h2><p>${esc(h.contact)}</p></div>` : ''}</section>
 </main>`;
