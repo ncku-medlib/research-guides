@@ -2,7 +2,7 @@
 title: PDF67頁頁順
 ---
 
-[開啟 PDF67頁頁順](https://sunfloraf-sketch.github.io/pdf67/)
+[開啟或下載 PDF67頁頁順](https://ncku-medlib.github.io/pdf67/)
 
 免安裝的 PDF 整理工具，用瀏覽器打開就能使用。檔案只在您的瀏覽器中處理，不會上傳到任何伺服器。
 
