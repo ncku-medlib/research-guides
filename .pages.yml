@@ -47,4 +47,5 @@ settings:
   content:
     merge: true
   commit:
-    identity: user
+    # repo 是公開的：用 app 存檔，避免把同仁的姓名與信箱寫進公開的修改紀錄
+    identity: app
