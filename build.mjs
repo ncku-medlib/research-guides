@@ -107,6 +107,8 @@ const out = ' target="_blank" rel="noopener"';
 const ext = L => `${icon('ext')}<span class="sr">${esc(L.ui.external)}</span>`;
 // 最後一個字和外部連結圖示綁在一起，避免圖示單獨換行
 const tail = (s, L) => { const c = [...s], z = c.pop(); return `${esc(c.join(''))}<span class="nb">${esc(z)}${ext(L)}</span>`; };
+// 頁尾聯絡資訊：電話、email 有填才顯示
+const contact = ({ phone, email } = {}) => [phone && `<a href="tel:${esc(phone.replace(/#/, ',').replace(/[^\d+,]/g, ''))}">${esc(phone)}</a>`, email && `<a href="mailto:${esc(email)}">${esc(email)}</a>`].filter(Boolean).map(x => `<span>${x}</span>`).join('');
 const groups = L => [...L.stages, L.faq];
 // 沒有內文的階段不另做一頁，點階段直接到第一個主題
 const isEmptyStage = p => p.slug === p.group?.page && !p.html.trim();
@@ -162,7 +164,7 @@ ${switcher(lang, slug)}
 </header>` : ''}
 ${cls === 'page' ? `<nav class="stagebar" aria-label="${esc(ui.stages)}">${groups(L).map(g => `<a href="${stageHref(lang, g)}"${g === cur ? ' class="on"' : ''}>${icon(g.page)}${esc(pages[lang][g.page].title)}</a>`).join('')}</nav>` : ''}
 ${main}
-<footer><p>${esc(L.org)}</p><a href="#top">${esc(ui.top)}</a></footer>
+<footer><p>${esc(L.org)}${contact(L.contact)}</p><a href="#top">${esc(ui.top)}</a></footer>
 <script src="search-index.js" defer></script>
 <script src="../assets/site.js" defer></script>
 </body>
@@ -276,7 +278,7 @@ ${L.featured ? `<a class="feat" href="${esc(L.featured.url)}"${out}>${tail(L.fea
 </div>${flower(lang)}${switcher(lang, 'index')}</section>
 <section class="cards">${site.cardOrder.map(n => card(L.stages[n - 1], n - 1)).join('\n')}</section>
 <section class="more"><div class="box faq"><h2><a href="faq.html">${esc(pages[lang].faq.title)}</a></h2><div class="cols">${pages[lang].faq.html.replace(/<hr>/g, '').replace(/ id="[^"]*"/g, '').split(/(?=<h2)/).filter(strip).map(s => `<div>${s.replace(/<(\/?)h2/g, '<$1h3')}</div>`).join('')}</div></div>
-${h ? `<div class="box"><h2>${esc(h.title)}</h2><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div><div class="help"><h2>${esc(h.contactTitle)}</h2><p>${esc(h.contact)}</p></div>` : ''}</section>
+${h ? `<div class="box faq"><h2>${esc(h.title)}</h2><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>` : ''}</section>
 </main>`;
 }
 
@@ -296,7 +298,7 @@ files['assets/logo.svg'] = logo();
 for (const [f, html] of Object.entries(files)) {
   if (!f.endsWith('.html')) continue;
   for (const [, u] of html.matchAll(/ href="([^"]+)"/g)) {
-    if (/^(https?:|mailto:)/.test(u)) continue;
+    if (/^(https?:|mailto:|tel:)/.test(u)) continue;
     const [p, a] = u.split('#');
     const t = p ? path.posix.join(path.posix.dirname(f), p) : f;
     if (t.startsWith('assets/')) { if (!files[t] && !fs.existsSync(t.replace('assets/', 'static/'))) errors.push(`${f}：缺少 ${u}`); continue; }

@@ -94,9 +94,9 @@ th,td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid 
 td .i{margin-right:6px}
 .red{color:#c0281c}.orange{color:#a85500}
 .video{aspect-ratio:16/9;max-width:640px;margin:14px 0}.video iframe{width:100%;height:100%;border:0;border-radius:14px}
-.help{background:var(--ink);color:#fff;border-radius:22px;padding:24px 26px;margin-bottom:20px;line-height:1.65}.more .help{margin:0}.help h2{margin:0 0 8px;font-size:20px}.help p{margin:0}
+.help{background:var(--ink);color:#fff;border-radius:22px;padding:24px 26px;margin-bottom:20px;line-height:1.65}.help h2{margin:0 0 8px;font-size:20px}.help p{margin:0}
 .help a{display:block;margin-top:16px;padding:10px;border-radius:13px;background:#fff;color:var(--ink);font-weight:700;text-align:center;text-decoration:none}.help a:hover{background:var(--tint)}
-footer{display:flex;justify-content:space-between;gap:20px;padding:26px max(20px,calc((100vw - 1360px)/2));background:var(--ink);color:#fff}footer p{margin:0}footer a{color:#fff}
+footer{display:flex;justify-content:space-between;gap:20px;padding:26px max(20px,calc((100vw - 1360px)/2));background:var(--ink);color:#fff}footer p{margin:0}footer p span{margin-left:20px}@media(max-width:600px){footer p{min-width:0}footer p span{display:block;margin:6px 0 0;overflow-wrap:anywhere}footer>a{flex:none}}footer a{color:#fff}
 
 @media(max-width:1200px){.wrap.has-aside{grid-template-columns:220px minmax(0,1fr)}.wrap.no-side.has-aside{grid-template-columns:minmax(0,1fr)}.has-aside aside{grid-column:2;margin-top:28px}.no-side aside{grid-column:1!important}.hero{padding-inline:40px 84px}}
 @media(max-width:959px){
@@ -114,7 +114,6 @@ body{font-size:16px}html{scroll-padding-top:64px}.bar{flex-wrap:wrap;gap:8px 16p
 @media print{.bar,.stagebar,.side,.tabs,.jump,aside,footer{display:none!important}.wrap{display:block!important}.js .tabbed [data-sec]:not(.on){display:block}}
 .i{overflow:visible}.cards,.more{max-width:1400px}
 @media(min-width:960px) and (max-width:1365px){.cards{gap:16px}.card{padding-inline:18px}}
-@media(min-width:820px){.more:has(.help){grid-template-columns:2fr 1fr}.more .help{align-self:start}}
 @media(max-width:600px){td .i{display:none}}
 .tile .i{width:36px;height:36px;stroke-width:1.6;color:#1f2450}.f{fill:none}.tile .f,.ic .f{fill:#fff}.stagebar .d{display:none}
 body{display:flex;flex-direction:column;min-height:100vh}footer{margin-top:auto}.wrap{width:100%}body>main{width:100%}

@@ -13,6 +13,7 @@
       "name": "中文",
       "siteTitle": "研究週期指引",
       "org": "成功大學崑巖醫學圖書分館",
+      "contact": { "phone": "06-2353535 #5122", "email": "medref@libmail.lib.ncku.edu.tw" },
       "intro": "呈現各階段適合之服務指引，含搜尋探勘、資料分析、論文寫作、投稿出版、學術傳播及評估成果等。",
       "featured": {
         "title": "快覽七個最強研究加料",
@@ -150,6 +151,7 @@
       "name": "English",
       "siteTitle": "NCKU Med Lib Research Guides",
       "org": "NCKU Medical Library",
+      "contact": { "phone": "06-2353535 #5122", "email": "medref@libmail.lib.ncku.edu.tw" },
       "intro": "",
       "help": {
         "title": "What we can help",
@@ -159,9 +161,7 @@
           "Turnitin - Plagiarism Checker",
           "EndNote - Reference Manager",
           "Journal Article Submission Guideline – Journal Citation Reports (JCR) & Predatory Publishers"
-        ],
-        "contactTitle": "Contact Us",
-        "contact": "Walk-in or Messenger on homepage (Weekday 8:00-12:00. 13:00-17:00)"
+        ]
       },
       "ui": {
         "search": "Search the guides",
@@ -267,11 +267,6 @@
           "text": "Please send the journal name and URL to the Medical Library. It may take about 1-3 working days.",
           "button": "Email the library",
           "url": "mailto:medref@libmail.lib.ncku.edu.tw"
-        },
-        {
-          "pages": "*",
-          "title": "Contact Us",
-          "text": "Walk-in or Messenger on homepage (Weekday 8:00-12:00. 13:00-17:00)"
         }
       ],
       "ringTitle": [
