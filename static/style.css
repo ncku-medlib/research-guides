@@ -72,6 +72,8 @@ h1,h2,h3,h4{line-height:1.35;text-wrap:balance}
 .side li a:hover{background:var(--tint)}.side [aria-current]{background:var(--main)!important;color:#fff!important;font-weight:700}
 .crumb{margin:0 0 16px;padding-top:8px;font-size:16px;line-height:1.6;color:var(--soft)}.crumb a{color:inherit}.crumb i{margin:0 .5em;font-style:normal}
 .crumb h1{display:inline;margin:0;font-size:inherit;line-height:inherit;font-weight:700;color:var(--ink)}
+article .lead{margin:0 0 20px;padding:0;background:none;border-radius:0}article .lead[open]{padding:0}article .lead>:last-child{margin-bottom:0}section.lead>:first-child{margin-top:0}
+article .lead summary{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0;color:var(--soft);font-size:15px;list-style:none}.lead summary::-webkit-details-marker{display:none}.lead summary::after{content:"";width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.lead[open] summary::after{transform:translateY(2px) rotate(225deg)}.lead summary:hover{color:var(--main)}.lead summary+*{margin-top:4px}
 .jump{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0 0 20px;font-size:16px}.jump a{color:var(--main)}
 .tabs{display:flex;gap:6px;align-items:flex-end;border-bottom:3px solid var(--main)}
 .tabs a{display:flex;align-items:center;justify-content:center;min-height:50px;padding:8px 20px;text-align:center;color:inherit;font-weight:500;line-height:1.35;text-decoration:none;background:color-mix(in srgb,var(--main) 13%,#fff);border-radius:14px 14px 0 0;transition:background .15s}
@@ -85,7 +87,7 @@ article ul,article ol{padding-left:1.4em}article li{margin:7px 0}article li::mar
 .btn{display:inline-block;padding:9px 22px;border-radius:13px;background:var(--main);color:#fff;font-weight:700;text-decoration:none}.btn:hover{background:var(--ink)}
 .shot{display:block;width:fit-content;max-width:100%;margin:6px 0}.shot img{display:block;border:1px solid var(--line);border-radius:12px}
 blockquote{margin:0 0 20px;padding:18px 24px;background:var(--tint);border-radius:16px}blockquote>:first-child{margin-top:0}blockquote>:last-child{margin-bottom:0}
-article details{margin:14px 0;border-radius:14px;padding:0 20px;background:var(--bg)}article details[open]{padding-bottom:10px}article summary{padding:12px 0;cursor:pointer;color:var(--main);font-weight:500}
+article details:not(.lead){margin:14px 0;border-radius:14px;padding:0 20px;background:var(--bg)}article details:not(.lead)[open]{padding-bottom:10px}article details:not(.lead)>summary{padding:12px 0;cursor:pointer;color:var(--main);font-weight:500}
 .scroll{overflow-x:auto;margin:18px 0}table{border-collapse:collapse;font-size:16px;line-height:1.6;width:100%;min-width:480px}
 th,td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}tr:first-child th{border-top:0;background:var(--tint);font-weight:700}th:first-child{border-radius:12px 0 0 12px}th:last-child{border-radius:0 12px 12px 0}
 td .i{margin-right:6px}
@@ -102,7 +104,7 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:26px max(20px
 @media(max-width:820px){.hero{grid-template-columns:1fr;gap:28px;padding:32px 28px 104px}}
 @media(max-width:600px){
 body{font-size:16px}html{scroll-padding-top:64px}.bar{flex-wrap:wrap;gap:8px 16px;padding:8px 16px;position:relative}.stagebar{top:0}
-.lang{margin-left:auto}.find{order:3;width:100%;margin:0}.home main{padding-top:10px}.hero .lang{top:14px;right:14px}#hits{left:0;width:100%}
+.brand{flex:1 1 0;min-width:0}.lang{margin-left:auto}.find{order:3;width:100%;margin:0}.home main{padding-top:10px}.hero .lang{top:14px;right:14px}#hits{left:0;width:100%}
 .hero{width:calc(100% - 20px);padding:26px 16px 96px;border-radius:24px}.big>.i{top:17px;left:16px}.big input{height:56px;padding:0 92px 0 44px;font-size:16px}.big button{top:7px;right:7px;height:42px;padding:0 14px}.big #hits{top:62px}.cards{grid-template-columns:1fr;gap:16px;padding:0 16px}.more{padding:0 16px}
 .tabs{flex-wrap:wrap;gap:8px;border:0;margin-bottom:14px}.tabs a{flex:1 1 40%;min-height:46px;padding:6px 12px;font-size:16px;border-radius:12px}article .tabs~.box{border-radius:22px}.wrap{padding-inline:16px}article .box{padding:20px}table{min-width:0;font-size:15px}th,td{padding:10px 8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

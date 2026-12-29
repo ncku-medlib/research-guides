@@ -34,9 +34,12 @@
   document.querySelector('[data-find]')?.addEventListener('click', () => { q.focus(); run(); });
   // 分頁籤：一次只顯示一節；網址帶 #段落 時自動切到該節
   const secs = [...document.querySelectorAll('.tabbed [data-sec]')], tabs = [...document.querySelectorAll('.tabs a')];
+  // 第一次切到另一個頁籤時收起介紹；之後由讀者自己開合
+  let lead = document.querySelector('details.lead');
   const show = id => {
     const target = id ? document.getElementById(id) : null, sec = target?.closest('.tabbed [data-sec]');
     if (!sec) return;
+    if (lead && !sec.classList.contains('on')) { lead.open = false; lead = null; }
     secs.forEach(s => s.classList.toggle('on', s === sec));
     tabs.forEach(t => (t.hash === '#' + sec.dataset.sec ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
     if (target.tagName !== 'H2') target.scrollIntoView();

@@ -169,12 +169,16 @@ ${main}
 }
 
 // 依二級標題把內文切成一盒一盒
-function boxes(page) {
+function boxes(page, ui) {
   const parts = page.html.replace(/<hr>\n?/g, '').split(/(?=<h2 )/).filter(p => strip(p) || /<img|<iframe/.test(p));
   const secs = parts.filter(p => p.startsWith('<h2 '));
   const tabbed = page.tabs && secs.length > 1;
   let first = true;
-  const lead = parts.filter(p => !p.startsWith('<h2 ')).map(p => `<section class="box lead">${p}</section>`).join('\n');
+  const lead = parts.filter(p => !p.startsWith('<h2 ')).map(p => {
+    if (!secs.length) return `<section class="box">${p}</section>`; // 整頁只有這段，維持白底
+    // 有頁籤的頁面，介紹可以收合；切換頁籤時 site.js 會自動收起
+    return tabbed ? `<details class="lead" open><summary>${esc(ui.intro)}</summary>${p}</details>` : `<section class="lead">${p}</section>`;
+  }).join('\n');
   const html = secs.map(p => {
     const id = p.match(/id="([^"]+)"/)[1];
     const on = first; first = false;
@@ -186,7 +190,7 @@ function boxes(page) {
 
 function inner(lang, page) {
   const L = site.languages[lang], ui = L.ui, g = page.group, isStage = page.slug === g.page;
-  const b = boxes(page);
+  const b = boxes(page, ui);
   const asides = (L.asides || []).filter(a => a.pages === '*' || a.pages.includes(page.slug));
   const nav = b.heads.length ? `<nav class="${b.tabbed ? 'tabs' : 'jump'}" aria-label="${esc(b.tabbed ? ui.sections : ui.onThisPage)}">${b.tabbed ? '' : `<b>${esc(ui.onThisPage)}</b>`}${b.heads.map((t, i) => `<a href="#${t.id}"${b.tabbed && !i ? ' aria-current="true"' : ''}>${esc(t.text)}</a>`).join('')}</nav>` : '';
   return `<div class="wrap${asides.length ? ' has-aside' : ''}${g.items.length ? '' : ' no-side'}">
