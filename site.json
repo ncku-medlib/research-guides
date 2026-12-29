@@ -241,15 +241,7 @@
             "publication-metrics",
             "h-index",
             "fwci",
-            "cnci",
-            {
-              "title": "研究影響力分析服務",
-              "url": "https://www.lib.ncku.edu.tw/using/activities/research/analysis.php"
-            },
-            {
-              "title": "學術指標",
-              "url": "https://www.lib.ncku.edu.tw/using/activities/research/academic_indicators.php"
-            }
+            "cnci"
           ]
         }
       ],
