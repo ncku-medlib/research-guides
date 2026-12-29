@@ -94,6 +94,59 @@ This course shows ways to use Endnote, Rayyan, and etc. in systematic reviews by
 
    </details>
 
+- **Data collection / database selection**
+
+1. <strong>I found a relevant study in the reference list of an included article. Can I include it, and how should I report it?</strong>
+
+   <details>
+   <summary>Show answer</summary>
+
+   (1) Yes. Report it under "Citation searching" on the right side of the PRISMA flow diagram (horizontal version).
+
+   (2) Then review why your original search strategy did not find it:
+
+   1. Does the search strategy need to be adjusted, for this review or the next one?
+   2. If none of the bibliographic databases index the study, the search strategy is not the problem.
+      However, check whether the article was published in a questionable (predatory) journal.
+
+   </details>
+
+2. <strong>A reviewer or professor asks "Why was PubMed not searched?" or says "Use PubMed instead of Ovid MEDLINE"</strong>
+
+   <details>
+   <summary>Suggested reply</summary>
+
+   1. **Support from the Cochrane Handbook**
+      The Cochrane Handbook strongly supports that the only two choices for searching MEDLINE are: PubMed or the Ovid interface.
+      [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/) provides access to a free version of MEDLINE that also includes up-to-date citations not yet indexed for MEDLINE . Additionally, PubMed includes records from journals that are not indexed for MEDLINE and records considered 'out-of-scope' from journals that are partially indexed for MEDLINE. Further details about MEDLINE, PubMed and PubMed Central and how they differ are available).
+      MEDLINE is also available on subscription from a number of other database vendors, such as EBSCO, Ovid, ProQuest and STN. Access is usually 'free at-the-point-of-use' to members of the institutions paying the subscriptions (e.g. hospitals and universities). Ovid MEDLINE (segment name 'MEDALL') covers all of the available content and metadata in PubMed with a delay of one working day (except during the annual reload, at the end of each year, when Ovid MEDLINE will not match the PubMed baseline). Aside from the MEDLINE records, Ovid includes all content types available in PubMed including: Epub Ahead of Print, In-Process, In-Data-Review & Other Non-Indexed Citations.
+      When searching MEDLINE via service providers or interfaces other than Ovid or PubMed, we recommend verification of the exact coverage of the database in relation to PubMed, where no explicit information on this is readily available. Note that MEDLINE (i.e. PubMed) is searched regularly by Cochrane for reports of trials. These records are included in CENTRAL (see online [Technical Supplement](https://training.cochrane.org/handbook/current/chapter-04-technical-supplement-searching-and-selecting-studies)).
+
+      Source: [https://training.cochrane.org/handbook/current/chapter-04](https://training.cochrane.org/handbook/current/chapter-04)
+   2. **Support from the producer of PubMed/MEDLINE**
+      The NLM (creator of PubMed/MEDLINE) also points out the components of PubMed. Source: [https://www.nlm.nih.gov/bsd/difference.html](https://www.nlm.nih.gov/bsd/difference.html)
+   3. **Advantages of choosing MEDLINE via Ovid over PubMed**
+
+   - **Almost equivalent completeness to PubMed**, including E-pub and In Process records, but excluding PubMed Central and e-books, which are not core SR requirements
+   - **Updates are delayed by only one working day** compared to PubMed
+   - **High support for search syntax**: proximity and truncation are more difficult to use on PubMed, resulting in very lengthy search queries
+
+   ![Comparison: Ovid supports proximity and truncation searching, so search queries are shorter than in PubMed](../../static/img/systematic-review-1.webp)
+
+   </details>
+
+3. <strong>My professor asked me to search PsycInfo, but I am not sure whether it is on EBSCOhost or Ovid. How can I search it?</strong>
+
+   <details>
+   <summary>Show answer</summary>
+
+   1. PsycInfo is sold on several platforms, including Ovid, EBSCOhost, ProQuest and APA (the producer's own platform). NCKU does not subscribe to PsycInfo.
+   2. Alternatives:
+      (1) Visit another university's library, or ask a student there to help run the search (each platform works slightly differently).
+      (2) Use [PsycNet](https://psycnet.apa.org/search), which searches APA databases such as PsycInfo, PsycArticles and PsycBooks together. PsycInfo itself requires payment: US$19.95 each time for 24 hours of searching and downloading records. Please check the website for the current price.
+
+   </details>
+
 ## Resources & Tools {#sr-resources}
 
 ### Related Guides
