@@ -1,18 +1,6 @@
 ---
-title: 常見問題 FAQ
+title: 其他常見問答
 layout: page
----
-
-## 學術研究影響力
-
-- [查詢與下載著作清單及指標的步驟](publication-metrics.md)
-
-## 學術指標定義
-
-- [H-index](h-index.md)
-- [FWCI](fwci.md)
-- [CNCI](cnci.md)
-
 ---
 
 ## 文書編輯
