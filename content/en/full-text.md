@@ -1,6 +1,5 @@
 ---
 title: Findit@NCKU
-layout: tabs
 ---
 
 What you need the most after finding the desired article is access to the full text! This section shows you how to use relevant functions in various databases and EndNote to obtain full-text articles quickly and legally, without blindly searching for full-text articles on library websites or online search engines and excluding various full-text sources provided by libraries.

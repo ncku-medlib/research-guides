@@ -1,6 +1,5 @@
 ---
 title: Researcher Identity
-layout: tabs
 ---
 
 Researcher Identity is aimed at establishing and gathering researchers' academic experience and a list of their works, to save the time of importing resumes and works repeatedly in different places, and to promote the visibility of their research results. Generally, a researcher is associated with a unique identifier to avoid confusions with their names (e.g., persons with same name and surname).

@@ -85,7 +85,7 @@ function load(lang, slug) {
     return k ? `<td>${a}${icon(k)}` : all;
   });
   html = html.replace(/<table>/g, '<div class="scroll" tabindex="0"><table>').replace(/<\/table>/g, '</table></div>');
-  return { lang, slug, title, html, tabs: /^layout:\s*tabs/m.test(head), toc: env.toc.filter(t => t.text), text: strip(html) };
+  return { lang, slug, title, html, tabs: !/^layout:\s*page/m.test(head), toc: env.toc.filter(t => t.text), text: strip(html) };
 }
 
 // ---------- 載入所有頁面 ----------
@@ -174,27 +174,29 @@ function boxes(page) {
   const secs = parts.filter(p => p.startsWith('<h2 '));
   const tabbed = page.tabs && secs.length > 1;
   let first = true;
-  const html = parts.map(p => {
-    if (!p.startsWith('<h2 ')) return `<section class="box lead">${p}</section>`;
+  const lead = parts.filter(p => !p.startsWith('<h2 ')).map(p => `<section class="box lead">${p}</section>`).join('\n');
+  const html = secs.map(p => {
     const id = p.match(/id="([^"]+)"/)[1];
     const on = first; first = false;
     return `<section class="box${on ? ' on' : ''}" data-sec="${id}">${p}</section>`;
   }).join('\n');
   const heads = page.toc.filter(t => t.level === 2);
-  return { html, tabbed, heads: heads.length > 1 ? heads : [] };
+  return { lead, html, tabbed, heads: heads.length > 1 ? heads : [] };
 }
 
 function inner(lang, page) {
   const L = site.languages[lang], ui = L.ui, g = page.group, isStage = page.slug === g.page;
   const b = boxes(page);
   const asides = (L.asides || []).filter(a => a.pages === '*' || a.pages.includes(page.slug));
-  const chips = b.heads.length ? `<nav class="chips${b.tabbed ? ' tabs' : ''}" aria-label="${esc(b.tabbed ? ui.sections : ui.onThisPage)}">${b.heads.map((t, i) => `<a href="#${t.id}"${b.tabbed && !i ? ' aria-current="true"' : ''}>${esc(t.text)}</a>`).join('')}</nav>` : '';
+  const nav = b.heads.length ? `<nav class="${b.tabbed ? 'tabs' : 'jump'}" aria-label="${esc(b.tabbed ? ui.sections : ui.onThisPage)}">${b.tabbed ? '' : `<b>${esc(ui.onThisPage)}</b>`}${b.heads.map((t, i) => `<a href="#${t.id}"${b.tabbed && !i ? ' aria-current="true"' : ''}>${esc(t.text)}</a>`).join('')}</nav>` : '';
   return `<div class="wrap${asides.length ? ' has-aside' : ''}${g.items.length ? '' : ' no-side'}">
 ${g.items.length ? `<details class="side"${isStage ? ' data-open' : ''}><summary>${esc(ui.inThisStage)}</summary><nav aria-label="${esc(ui.inThisStage)}"><ul>${g.items.map(i => `<li>${link(lang, i, page.slug)}</li>`).join('')}</ul></nav></details>` : ''}
 <main id="main">
 <div class="crumb"><a href="index.html">${esc(ui.home)}</a><i>/</i>${isStage ? '' : `${isEmptyStage(pages[lang][g.page]) ? `<span>${esc(pages[lang][g.page].title)}</span>` : `<a href="${g.page}.html">${esc(pages[lang][g.page].title)}</a>`}<i>/</i>`}<h1>${esc(page.title)}</h1></div>
-${chips}
+${b.tabbed ? '' : nav}
 <article class="${b.tabbed ? 'tabbed' : ''}">
+${b.lead}
+${b.tabbed ? nav : ''}
 ${b.html}
 </article>
 </main>

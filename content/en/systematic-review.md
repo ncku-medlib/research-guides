@@ -1,6 +1,5 @@
 ---
 title: Systematic Review
-layout: tabs
 ---
 
 [SR x EBM Happy SearchHen](https://sunfloraf-sketch.github.io/sr-search-toolkit/?lang=en)  PICO Strategy Builder | Syntax Converter | Proximity Builder | PubMed Light

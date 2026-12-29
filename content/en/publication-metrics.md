@@ -1,5 +1,6 @@
 ---
 title: Steps to query and download the list of publications and their metrics
+layout: page
 ---
 
 [Click here to go to Scival](https://www.scival.com/home)

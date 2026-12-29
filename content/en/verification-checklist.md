@@ -1,5 +1,6 @@
 ---
 title: Verification Checklist and Examples
+layout: page
 ---
 
 ## Verification Precautions

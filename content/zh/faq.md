@@ -1,5 +1,6 @@
 ---
 title: 常見問題 FAQ
+layout: page
 ---
 
 ## 學術研究影響力

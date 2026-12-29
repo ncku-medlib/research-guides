@@ -1,6 +1,5 @@
 ---
 title: 參考文獻管理軟體
-layout: tabs
 ---
 
 ## EndNote

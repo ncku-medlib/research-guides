@@ -1,5 +1,6 @@
 ---
 title: Assessing Outcomes
+layout: page
 ---
 
 ## [研究影響力分析服務](https://www.lib.ncku.edu.tw/using/activities/research/analysis.php)

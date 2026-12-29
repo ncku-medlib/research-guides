@@ -1,6 +1,5 @@
 ---
 title: 系統性回顧研究
-layout: tabs
 ---
 
 [SR x EBM Happy SearchHen 搜尋策略生成雞](https://sunfloraf-sketch.github.io/sr-ebm-happy-searchhen/?lang=zh): [PICO檢索策略](https://sunfloraf-sketch.github.io/sr-ebm-happy-searchhen/pico-builder.html)

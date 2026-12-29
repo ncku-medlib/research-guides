@@ -1,6 +1,5 @@
 ---
 title: Reference Management Software
-layout: tabs
 ---
 
 ## EndNote {#endnote}

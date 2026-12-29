@@ -23,11 +23,11 @@ content:
         type: string
         required: true
       - name: layout
-        label: 分頁籤
-        description: 選 tabs 時，每個「##」標題會變成一個分頁
+        label: 版面
+        description: 不選時，每個「##」標題會變成一個頁籤；選 page 則全部顯示在同一頁
         type: select
         options:
-          values: [tabs]
+          values: [page]
       - name: body
         label: 內文
         type: code

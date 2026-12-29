@@ -1,5 +1,6 @@
 ---
 title: 查證列表及範例
+layout: page
 ---
 
 請優先注意[機構規範](institutional-policy.md)

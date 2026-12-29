@@ -12,7 +12,9 @@
       return { p, score, head: heads[0], at: x.indexOf(words[0]) };
     }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 12);
     if (!found.length) hits.append(el('p', '', hits.dataset.none));
-    for (const { p, head, at } of found) {
+    for (const { p, head: hit, at } of found) {
+      // 內文找到時，跳到該字所在的段落（頁籤會自動切換）
+      const x = p.x.toLowerCase(), head = hit || p.h.filter(h => { const i = x.indexOf(h[1].toLowerCase()); return i >= 0 && i <= at; }).pop();
       const a = el('a'); a.href = p.u + (head ? '#' + head[0] : '');
       a.append(el('b', '', p.t), el('small', '', p.g));
       if (at >= 0) a.append(el('span', '', (at > 20 ? '…' : '') + p.x.slice(Math.max(0, at - 20), at + 70)));
@@ -31,7 +33,7 @@
   });
   document.querySelector('[data-find]')?.addEventListener('click', () => { q.focus(); run(); });
   // 分頁籤：一次只顯示一節；網址帶 #段落 時自動切到該節
-  const secs = [...document.querySelectorAll('.tabbed [data-sec]')], tabs = [...document.querySelectorAll('.chips.tabs a')];
+  const secs = [...document.querySelectorAll('.tabbed [data-sec]')], tabs = [...document.querySelectorAll('.tabs a')];
   const show = id => {
     const target = id ? document.getElementById(id) : null, sec = target?.closest('.tabbed [data-sec]');
     if (!sec) return;

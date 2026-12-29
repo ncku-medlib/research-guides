@@ -1,5 +1,6 @@
 ---
 title: FAQ
+layout: page
 ---
 
 ## Academic Impact

@@ -1,6 +1,5 @@
 ---
 title: Systematic Review with AI
-layout: tabs
 ---
 
 Systematic Review (SR) is a research methodology. Can the emergence of ChatGPT and related AI technologies help accelerate the process of SR research? From the collection of search terms and the development of search strategies, to the selection of articles, the review of studies, data extraction and the generation of papers, which tasks are suitable for AI assistance? And which tasks still require the continued effort of human intellect?

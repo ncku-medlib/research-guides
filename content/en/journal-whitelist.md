@@ -1,5 +1,6 @@
 ---
 title: Whitelist
+layout: page
 ---
 
 > **True Story**
