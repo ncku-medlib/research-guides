@@ -11,4 +11,4 @@ title: 學術社群經營
 
 找工作與找人才的社群網站，雖然不是學術圈專屬，但加入也有助於提升學術交流與推廣。您也可以逛逛[成功大學專頁](https://www.linkedin.com/school/national-cheng-kung-university/mycompany/)。
 
-## [學術社群平台比較表 (成大圖書館製)](http://www.lib.ncku.edu.tw/using/activities/research/social_platform_comparison.pdf)
+## [學術社群平台比較表](http://www.lib.ncku.edu.tw/using/activities/research/social_platform_comparison.pdf)
