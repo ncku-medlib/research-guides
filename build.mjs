@@ -108,7 +108,7 @@ const ext = L => `${icon('ext')}<span class="sr">${esc(L.ui.external)}</span>`;
 // 最後一個字和外部連結圖示綁在一起，避免圖示單獨換行
 const tail = (s, L) => { const c = [...s], z = c.pop(); return `${esc(c.join(''))}<span class="nb">${esc(z)}${ext(L)}</span>`; };
 // 頁尾聯絡資訊：電話、email 有填才顯示
-const contact = ({ phone, email } = {}) => [phone && `<a href="tel:${esc(phone.replace(/#/, ',').replace(/[^\d+,]/g, ''))}">${esc(phone)}</a>`, email && `<a href="mailto:${esc(email)}">${esc(email)}</a>`].filter(Boolean).map(x => `<span>${x}</span>`).join('');
+const contact = ({ phone, email } = {}) => [phone && esc(phone), email && `<a href="mailto:${esc(email)}">${esc(email)}</a>`].filter(Boolean).map(x => `<span>${x}</span>`).join('');
 const groups = L => [...L.stages, L.faq];
 // 沒有內文的階段不另做一頁，點階段直接到第一個主題
 const isEmptyStage = p => p.slug === p.group?.page && !p.html.trim();
@@ -298,7 +298,7 @@ files['assets/logo.svg'] = logo();
 for (const [f, html] of Object.entries(files)) {
   if (!f.endsWith('.html')) continue;
   for (const [, u] of html.matchAll(/ href="([^"]+)"/g)) {
-    if (/^(https?:|mailto:|tel:)/.test(u)) continue;
+    if (/^(https?:|mailto:)/.test(u)) continue;
     const [p, a] = u.split('#');
     const t = p ? path.posix.join(path.posix.dirname(f), p) : f;
     if (t.startsWith('assets/')) { if (!files[t] && !fs.existsSync(t.replace('assets/', 'static/'))) errors.push(`${f}：缺少 ${u}`); continue; }
