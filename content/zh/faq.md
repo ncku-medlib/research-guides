@@ -15,3 +15,8 @@ layout: page
 
 - [PDF67頁頁順](pdf67.md)
   - 免安裝的 PDF 整理工具：合併、排序、簽名、頁碼、壓縮
+
+## AI查證工具
+
+- [AI回答引用查核](ai-citation-audit.md)
+  - 逐句對照原始文獻，檢查 AI 回答的出處是否正確

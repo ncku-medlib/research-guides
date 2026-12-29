@@ -75,6 +75,9 @@ function load(lang, slug) {
   // 內文連結：.md 換成 .html，外部連結另開視窗
   html = html.replace(/<a href="([^"]+)"/g, (all, u) => {
     if (isExternal(u)) return `<a href="${u}" target="_blank" rel="noopener"`;
+    // static/files 裡的檔案：PDF 另開視窗，其他直接下載
+    const s = u.match(/^(?:\.\.\/)*static\/(.+)$/);
+    if (s) return `<a href="../assets/${s[1]}"${/\.pdf$/i.test(u) ? ' target="_blank" rel="noopener"' : ' download'}`;
     const m = u.match(/^([\w-]+)\.md(#.*)?$/);
     return m ? `<a href="${m[1]}.html${m[2] || ''}"` : all;
   });

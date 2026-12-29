@@ -125,7 +125,9 @@
           "word-editing",
           "database-email",
           { "heading": "文書工具" },
-          "pdf67"
+          "pdf67",
+          { "heading": "AI查證工具" },
+          "ai-citation-audit"
         ]
       },
       "asides": [
