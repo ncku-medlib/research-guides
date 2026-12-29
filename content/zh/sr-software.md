@@ -16,6 +16,8 @@ title: 系統性回顧與統合分析軟體
 
 [Meta-Analysis with R](https://link.springer.com/book/10.1007/978-3-319-21416-0) <strong>(E-Book, Springer Publishing)</strong>
 
-## Systematic Review Toolbox (網站暫時關閉)
+## Systematic Review Toolbox
+
+[前往網站](https://systematicreviewtools.com/)
 
 一個彙整系統性文獻回顧研究過程中可以採用的相關軟體的網站，包含計畫書發展、自動化搜尋、研究篩選、品質評估、資料萃取、自動分析、文字分析、統合分析、書面報告、協同合作、文件管理等工具軟體，可以依照目的、學科領域、軟體費用等，搜尋適用的軟體。
