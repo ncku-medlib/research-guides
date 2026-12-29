@@ -30,19 +30,18 @@ AI 回答附了出處，不代表出處真的支持那句話。這個工具是�
 
 ### 下載與安裝
 
-三個檔案的查核步驟相同，只是配合各平台的上傳格式，選您使用的平台即可。下載後不用解壓縮，直接上傳。
+兩個檔案的查核步驟相同，只是配合各平台的上傳格式，選您使用的平台即可。下載後不用解壓縮，直接上傳。
 
 | 平台 | 檔案 | 安裝步驟 |
 |---|---|---|
 | Claude | [下載](../../static/files/ai-answer-citation-audit-claude.zip) | 對話框的「＋」> 外掛程式 > 管理外掛程式 > 新增 > 上傳外掛程式 |
 | ChatGPT | [下載](../../static/files/ai-answer-citation-audit-chatgpt.zip) | 對話框的「＋」> 外掛程式 > 連接外掛程式 > 新增 > 上傳外掛程式封存檔 > 選擇檔案 > 新增外掛程式 |
-| Gemini | [下載](../../static/files/ai-answer-citation-audit-gemini.zip) | Skills 頁面 > Create > Upload |
 
 各平台的選單名稱與適用方案可能調整，請以平台當下的畫面為準。
 
 ### 使用方式
 
-1. 在 Claude 或 ChatGPT 按對話框的「＋」> 外掛程式，選「ai-answer-citation-audit」。
+1. 按對話框的「＋」> 外掛程式，選「ai-answer-citation-audit」。
 2. 貼上 AI 回答的全文，連同參考書目，然後送出。
 3. 過程中如果詢問是否使用 PubMed，請選擇允許，AI 才能查詢文獻。
 4. 先看初步報告。標示「暫定」的項目只讀到摘要，可以再提供全文請 AI 重新查核。
