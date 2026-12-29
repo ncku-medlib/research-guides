@@ -70,7 +70,7 @@ h1,h2,h3,h4{line-height:1.35;text-wrap:balance}
 .wrap.has-aside{grid-template-columns:240px minmax(0,1fr) 270px}.wrap.no-side{grid-template-columns:minmax(0,1fr)}.wrap.no-side.has-aside{grid-template-columns:minmax(0,1fr) 270px}
 .side>summary{display:none}.side nav{position:sticky;top:140px;max-height:calc(100vh - 156px);overflow:auto}
 .side li a{display:block;padding:9px 16px;border-radius:13px;color:inherit;text-decoration:none;font-size:16px;line-height:1.5}
-.side .cat{padding:9px 16px 3px;font-size:14px;font-weight:700;color:var(--main)}.side li+.cat{margin-top:12px}
+.side .cat{padding:9px 16px 3px;font-size:16px;font-weight:700;color:var(--ink)}.side li+.cat{margin-top:12px}
 .side li a:hover{background:var(--tint)}.side [aria-current]{background:var(--main)!important;color:#fff!important;font-weight:700}
 .crumb{margin:0 0 16px;padding-top:8px;font-size:16px;line-height:1.6;color:var(--soft)}.crumb a{color:inherit}.crumb i{margin:0 .5em;font-style:normal}
 .crumb h1{display:inline;margin:0;font-size:inherit;line-height:inherit;font-weight:700;color:var(--ink)}
