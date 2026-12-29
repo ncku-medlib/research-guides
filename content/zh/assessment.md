@@ -1,6 +1,5 @@
 ---
 title: 評估成果
-layout: page
 ---
 
 ## [學術研究力影響分析服務](https://www.lib.ncku.edu.tw/using/activities/research/analysis.php)

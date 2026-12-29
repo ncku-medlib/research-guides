@@ -1,11 +1,12 @@
 ---
 title: 查證列表及範例
-layout: page
 ---
 
 請優先注意[機構規範](institutional-policy.md)
 
-## 查證清單與範例表: [下載](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=JournalCheck.docx)
+## 查證清單與範例表
+
+[下載查證清單與範例表 (Word)](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=JournalCheck.docx)
 
 ## 查證準備資料
 

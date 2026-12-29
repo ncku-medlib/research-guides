@@ -1,6 +1,5 @@
 ---
 title: Assessing Outcomes
-layout: page
 ---
 
 ## H-index

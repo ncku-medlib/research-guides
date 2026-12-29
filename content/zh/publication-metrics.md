@@ -1,11 +1,8 @@
 ---
 title: 查詢與下載著作清單及指標的步驟
-layout: page
 ---
 
 [點此前往Scival](https://www.scival.com/home)
-
-目錄：
 
 ## 建立清單
 

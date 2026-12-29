@@ -1,6 +1,5 @@
 ---
 title: Whitelist
-layout: page
 ---
 
 > **True Story**
@@ -14,17 +13,23 @@ The table below provides web links to the whitelist and greylist of journals/pub
 
 Journal Citation Reports (JCR) provide information on various types of indicators for journals indexed in SCIE, SSCI, AHCI and ESCI. JCR publishes data for previous years in July of every year. These data include journals' impact factor, which represents the number of times an article is cited over the past two years. The number of articles and citations is based on over 22,000 journals rigorously reviewed and indexed in SCIE, SSCI, AHCI and ESCI every year. This important source is deemed as a key indicator. In JCR, you can also tick the option to display only open access journals. Where necessary, please also check [JCR's Title Suppressions list](https://journalcitationreports.zendesk.com/hc/en-gb/articles/28351398819089-Title-Suppressions).
 
-## List of journals indexed in SCI(E), SSCI, AHCI & ESCI： Master Journal List / Web of Science
+## SCI(E), SSCI, AHCI & ESCI
+
+List of indexed journals: Master Journal List / Web of Science
 
 JCR is updated annually, making it impossible to check whether a recently published article is still indexed. Therefore you can also use the [Master Journal List](http://mjl.clarivate.com/) or [Web of Science](https://research.lib.ncku.edu.tw/er/geter/DB000000298) to check whether a recently published article is still indexed.
 
-## Journals indexed in MEDLINE：[Current Indexed Journals](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=currentlyindexed)
+## MEDLINE
+
+Journals indexed in MEDLINE: [Current Indexed Journals](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=currentlyindexed)
 
 MEDLINE is a periodical index database most commonly used in the medical field. If you want to make your articles more visible, you should look for journals currently indexed in MEDLINE. As shown in the screenshot below, leave a space after "currently indexed" in the search field, and enter the journal's name or ISSN to check whether the journal is currently indexed.
 
 ![Screenshot: MEDLINE is a periodical index database most commonly used in](../../static/img/journal-whitelist-1.webp)
 
-## [Journals indexed in Embase](https://www.elsevier.com/solutions/embase-biomedical-research/coverage-and-content)
+## Embase
+
+[Journals indexed in Embase](https://www.elsevier.com/solutions/embase-biomedical-research/coverage-and-content)
 
 ## [DOAJ – Directory of Open Access Journals](https://doaj.org/)
 

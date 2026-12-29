@@ -1,6 +1,5 @@
 ---
 title: 重要白名單查證
-layout: page
 ---
 
 > **真實案例**
@@ -17,13 +16,17 @@ Journal Citation Reports (JCR)提供SCIE & SSCI收錄期刊的各種指標資訊
 
 JCR為每年更新，無法查確認近期出版文章是否仍持續被收錄，因此可以搭配查詢[Master Journal List](https://mjl.clarivate.com/)，或透過[Web of Science](https://research.lib.ncku.edu.tw/er/geter/DB000000298)查詢近期出版文章是否有持續被收錄。
 
-## MEDLINE收錄期刊：[Current Indexed Journals](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=currentlyindexed)
+## MEDLINE收錄期刊
+
+查詢現行收錄期刊：[Current Indexed Journals](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=currentlyindexed)
 
 MEDLINE是醫學領域最常被使用的期刊索引資料庫，若希望您的出版文章容易被搜尋到，建議連結查詢MEDLINE現行收錄期刊。如下圖，在畫面搜尋欄位中currentlyindexly後空一格，接著輸入期刊名稱或ISSN，即可查詢是否屬於現行收錄期刊。
 
 ![圖示：MEDLINE是醫學領域最常被使用的期刊索引資料庫，若希望您的出版文章容易被搜尋到，建議連結查詢MEDLINE現行收錄期](../../static/img/journal-whitelist-1.webp)
 
-## [Embase收錄期刊](https://www.elsevier.com/solutions/embase-biomedical-research/coverage-and-content) 點選Download a list of journals currently covered in Embase
+## Embase收錄期刊
+
+前往[Embase收錄範圍網頁](https://www.elsevier.com/solutions/embase-biomedical-research/coverage-and-content)，點選Download a list of journals currently covered in Embase
 
 ## [DOAJ – Directory of Open Access Journals](https://doaj.org/)
 

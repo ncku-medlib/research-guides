@@ -39,8 +39,8 @@
   const fold = (d, moved) => {
     const from = d.offsetHeight, y = scrollY; d.open = false;
     const gap = from - d.offsetHeight;
-    // 已往下捲：直接收起，由 keep 補回捲動量，畫面不動；在頁首：慢慢收起
-    if (!moved || y >= gap || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    // 已往下捲：直接收起，由 keep 補回捲動量；在頁首：慢慢收起
+    if (!moved || y > 0 || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
     d.open = true; d.style.overflow = 'hidden';
     d.animate({ height: [from + 'px', from - gap + 'px'] }, { duration: 260, easing: 'ease-out' }).onfinish = () => { d.open = false; d.style.overflow = ''; };
   };
