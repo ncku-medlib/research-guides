@@ -65,7 +65,7 @@ title: 系統性回顧研究
 
 ---
 
-## 主題二：PRISMA文獻篩選流程管理
+## 主題二：PRISMA文獻篩選流程
 
 在系統性文獻回顧(SR)研究過程中，可以運用EndNote、Rayyan等工具，依循[PRISMA Flow Diagram](https://www.prisma-statement.org/prisma-2020-flow-diagram) <strong>(</strong>[醫圖範例word](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=PRISMA_2020_flow_NCKUmedlib_EX.docx)<strong>)</strong>，進行文獻篩選流程的管理，包含匯入書目、去除重複、篩選文章相關性，以及彙整兩位(以上)的Review Authors篩選共識。
 
@@ -185,4 +185,4 @@ SR0為線上課程，其餘單元在醫分館電腦教室上課。報名人數�
 課程錄影與教材放在育才網，登入並加入課程後即可觀看 (限成功大學與成大醫院)：
 
 - [主題一：文獻搜尋方法](https://ge.ncku.edu.tw/course/view.php?id=3030#section-2)
-- [主題二：PRISMA文獻篩選流程管理](https://ge.ncku.edu.tw/course/view.php?id=3030#section-4)
+- [主題二：PRISMA文獻篩選流程](https://ge.ncku.edu.tw/course/view.php?id=3030#section-4)
