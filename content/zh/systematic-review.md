@@ -4,7 +4,7 @@ title: 系統性回顧研究
 
 系統性文獻回顧 (systematic review, SR)是實證醫學領域裡文獻證據等級最高的研究設計，乃針對特定醫療問題，遵循嚴謹、系統性與可重複的方法以降低研究偏差的可能，從擬訂問題、搜尋、篩選與評讀原始研究，並整合呈現研究證據與提供臨床建議的一種研究方法，統合分析 (meta-analysis, MA)則加以利用統計學方法將不同研究的數據統整，提供了量化的證據。
 
-醫圖依循Cochrane Handbook與PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses)等研究準則進行教材設計，以達效率及周全文獻搜尋與管理，促進發表高品質研究。每月定期開課，課程內容分為兩主題四單元，完成指定課程者即頒發研習證明。
+醫圖依循Cochrane Handbook與PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses)等研究準則進行教材設計，以達效率及周全文獻搜尋與管理，促進發表高品質研究。每學期開課兩輪，課程內容分為兩主題四單元，完成指定課程者即頒發研習證明。
 
 ## 主題一：文獻搜尋方法 {#s-ec251e7c}
 
