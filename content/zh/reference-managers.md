@@ -1,7 +1,6 @@
 ---
 title: 參考文獻管理軟體
 ---
-
 ## EndNote
 
 Clarivate所發行的參考文獻管理軟體，具有匯入書目、自動下載全文等等功能，利於撰寫論文時插入引用文獻並轉換參考書目格式。還可以建立群組進行歸類。
@@ -24,6 +23,7 @@ Clarivate所發行的參考文獻管理軟體，具有匯入書目、自動下�
 - [EndNote 找全文](full-text.md#endnote-find-full-text)
 - <strong>EndNote for GenAI 摘要快速對接引用:</strong> [講義](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote%20for%20AI%20Citations.pdf) <strong>|</strong> [講義+練習檔](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote%20for%20AI%20Citations.zip) <strong>|</strong> [育才網錄影](https://ge.ncku.edu.tw/mod/hvp/view.php?id=26410)
 - 其他: [補充練習與FAQ](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote_%E8%A3%9C%E5%85%85%E7%B7%B4%E7%BF%92%E8%88%87FAQ.pdf)  |  [文獻篩選流程管理](systematic-review.md#s-9db5a970)
+- [原投稿A期刊要求的內文引用的前置需有空格，但改投B期刊為不需空格，如何處理？](endnote-faq.md)
 
 ## EndNote Styles {#endnote-styles}
 
@@ -71,4 +71,4 @@ Elsevier所推出的免費版文獻管理軟體，提供個人帳號2GB儲存空
 - 一款開放原始碼的免費文獻管理軟體，藉由撰寫程式高手們貢獻各種外掛功能提供各界免費使用。
 - Zotero優勢 (相較於EndNote): 提供中英文介面，結合瀏覽器擴充功能能匯入各種資料類型的書目、在下載書目後即自動抓取全文、自動辨識重複項目，插入引用外還能插入筆記等。
 - [講義](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=Zotero%20manual_%E6%88%90%E5%A4%A7%E9%86%AB%E5%9C%96.pdf)
-- [EndNote FAQ](endnote-faq.md)
+
