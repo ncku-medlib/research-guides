@@ -6,7 +6,7 @@ title: 關閉Word智慧引號 (改為直引號)
 
 1. Word功能表 > 檔案 > 選項
 
-   ![圖示：for Windows](../../static/img/word-smart-quotes-1.webp)
+   ![圖示：for Windows](../../static/img/word-smart-quotes-open.webp)
 
 2. 校訂 > 自動校正選項
 
