@@ -3,12 +3,6 @@ title: Assessing Outcomes
 layout: page
 ---
 
-## [研究影響力分析服務](https://www.lib.ncku.edu.tw/using/activities/research/analysis.php)
-
-Applicants from the College of Medicine and its affiliated hospitals can download the [Personal Application Form](https://www.lib.ncku.edu.tw/using/form/research-personal.odt), fill it out, and then either scan and send it electronically or submit a paper copy to the counter at the Medical Library.
-
-## [學術指標](https://www.lib.ncku.edu.tw/using/activities/research/academic_indicators.php)
-
 ## H-index
 
 A set of papers is sorted by the number of citations they receive. When the rank and the number of citations are equivalent, that number is taken as the H-index. For example, an H-index of 49 means "there are 49 papers that have been cited at least 49 times each.”
