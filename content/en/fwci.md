@@ -14,5 +14,3 @@ This index represents the number of times a set of (or a single) articles is cit
 - FWCI value \< 1: Performance is below the global average.
 
 For example, an FWCI of 1.39 indicates that the citation impact is 39% higher than the global average.
-
-![Illustrated calculation of FWCI and CNCI](../../static/img/assessment-2.webp)
