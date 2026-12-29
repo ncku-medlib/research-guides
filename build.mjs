@@ -115,6 +115,14 @@ const link = (lang, it, cur) => {
   return `<a href="${it}.html"${it === cur ? ' aria-current="page"' : ''}>${esc(pages[lang][it]?.title ?? it)}</a>`;
 };
 
+// 搜尋框：首頁放在主視覺中央（big），內頁放在頁首
+const finder = (ui, big) => `<div class="find${big ? ' big' : ''}" role="search">${icon('find')}
+<label class="sr" for="q">${esc(ui.search)}</label>
+<input id="q" type="search" placeholder="${esc(big ? ui.searchHint : ui.search)}" autocomplete="off" aria-controls="hits">
+${big ? `<button type="button" data-find>${esc(ui.go)}</button>` : ''}
+<div id="hits" hidden data-none="${esc(ui.noResults)}" aria-live="polite"></div>
+</div>`;
+
 function shell(lang, slug, title, main, cls) {
   const L = site.languages[lang], ui = L.ui, other = lang === 'zh' ? 'en' : 'zh', a = site.analytics;
   const has = slug === 'index' || pages[other][slug];
@@ -139,12 +147,8 @@ ${a.enabled ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${
 <body class="${cls}" id="top">
 <a class="skip" href="#main">${esc(ui.skip)}</a>
 <header class="bar">
-<a class="brand" href="index.html"><img src="../assets/logo.svg" alt="" width="48" height="48"><span><b>${esc(L.siteTitle)}</b><small>${esc(L.org)}</small></span></a>
-<div class="find" role="search">${icon('find')}
-<label class="sr" for="q">${esc(ui.search)}</label>
-<input id="q" type="search" placeholder="${esc(ui.search)}" autocomplete="off" aria-controls="hits">
-<div id="hits" hidden data-none="${esc(ui.noResults)}" aria-live="polite"></div>
-</div>
+${cls === 'page' ? `<a class="brand" href="index.html"><img src="../assets/logo.svg" alt="" width="48" height="48"><span><b>${esc(L.siteTitle)}</b><small>${esc(L.org)}</small></span></a>
+${finder(ui)}` : ''}
 <a class="lang" lang="${site.languages[other].htmlLang}" href="../${other}/${has ? slug : 'index'}.html"${has ? '' : ` title="${esc(ui.switchHome)}" aria-label="${esc(ui.switchTo)}: ${esc(ui.switchHome)}"`}>${esc(ui.switchTo)}</a>
 </header>
 ${cls === 'page' ? `<nav class="stagebar" aria-label="${esc(ui.stages)}">${groups(L).map(g => `<a href="${stageHref(lang, g)}"${g === cur ? ' class="on"' : ''}>${icon(g.page)}${esc(pages[lang][g.page].title)}</a>`).join('')}</nav>` : ''}
@@ -252,7 +256,7 @@ function home(lang) {
 <section class="hero"><div>
 <h1>${esc(L.siteTitle)}</h1>
 ${L.intro ? `<p>${esc(L.intro)}</p>` : ''}
-<button type="button" class="big" data-find>${icon('find')}<span>${esc(ui.searchHint)}</span><b>${esc(ui.search)}</b></button>
+${finder(ui, true)}
 ${L.featured ? `<a class="feat" href="${esc(L.featured.url)}"${out}>${tail(L.featured.title, L)}</a>` : ''}
 </div>${flower(lang)}</section>
 <section class="cards">${L.stages.map(card).join('\n')}</section>

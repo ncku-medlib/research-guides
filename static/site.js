@@ -29,7 +29,7 @@
     else if (e.key === 'ArrowUp' && i >= 0) { e.preventDefault(); (all[i - 1] || q).focus(); }
     else if (e.key === 'Enter' && e.target === q && all.length && !e.isComposing) all[0].click();
   });
-  document.querySelector('[data-find]')?.addEventListener('click', () => { scrollTo(0, 0); q.focus(); });
+  document.querySelector('[data-find]')?.addEventListener('click', () => { q.focus(); run(); });
   // 分頁籤：一次只顯示一節；網址帶 #段落 時自動切到該節
   const secs = [...document.querySelectorAll('.tabbed [data-sec]')], tabs = [...document.querySelectorAll('.chips.tabs a')];
   const show = id => {

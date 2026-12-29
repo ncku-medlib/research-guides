@@ -31,7 +31,8 @@
         "stages": "研究階段",
         "top": "回頁首",
         "all": "查看全部 {n} 項",
-        "sections": "本頁分頁"
+        "sections": "本頁分頁",
+        "go": "搜尋"
       },
       "stages": [
         {
@@ -174,7 +175,8 @@
         "stages": "Research stages",
         "top": "Back to top",
         "all": "View all {n}",
-        "sections": "Page sections"
+        "sections": "Page sections",
+        "go": "Search"
       },
       "stages": [
         {
