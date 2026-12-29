@@ -71,6 +71,29 @@ This course shows ways to use Endnote, Rayyan, and etc. in systematic reviews by
 - <strong> Screening Templates:</strong> [Two Review Authors](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E9%9B%99%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) <strong>|</strong> [Single Review Author](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E5%96%AE%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) (Please upzip the file fist, you will see groups.)
 - [Rayyan](https://www.rayyan.ai/): An online collaboration website for SR result screening process
 
+## FAQ {#sr-faq}
+
+- **Protocol registration**
+
+1. <strong>Where can I register my systematic review protocol?</strong>
+
+   <details>
+   <summary>Show answer</summary>
+
+   Register before you start screening studies, and report the registry name and registration number in your paper. Common registries:
+
+   | Registry | Suitable for | Cost |
+   |---|---|---|
+   | [PROSPERO](https://www.crd.york.ac.uk/prospero/) | Systematic reviews with a health-related outcome. Scoping reviews are **not accepted** | <span class="nb">Free</span> |
+   | [OSF](https://osf.io/) | All review types in any discipline, including scoping reviews | <span class="nb">Free</span> |
+   | [INPLASY](https://inplasy.com/) | All review types, including scoping reviews. Each protocol receives a DOI | <span class="nb">Paid</span> |
+
+   - Health-related systematic reviews: choose PROSPERO first
+   - Scoping reviews or non-health topics: choose OSF
+   - Please check each registry's website for current eligibility, fees and processing time
+
+   </details>
+
 ## Resources & Tools {#sr-resources}
 
 ### Related Guides
