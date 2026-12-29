@@ -156,55 +156,6 @@ title: 系統性回顧研究
 
 ---
 
-## 常用資料庫 {#sr-databases}
-
-校外連線圖書館電子資源，請[啟用VPN](https://medlib.lib.ncku.edu.tw/medlib/ServiceAssistance/ElectronicResources.php)。
-
-### 醫學
-
-- [Embase](https://research.lib.ncku.edu.tw/er/geter/DB000000742)
-- [MEDLINE \[OVID\]](https://research.lib.ncku.edu.tw/er/geter/DB000000228)
-- [PubMed](https://research.lib.ncku.edu.tw/er/geter/DB000000281)
-- [CINAHL \[EBSCOhost\]](https://research.lib.ncku.edu.tw/er/geter/DB000001005)
-- [Cochrane Library](https://research.lib.ncku.edu.tw/er/geter/DB000000078)
-
-MEDLINE、Embase 與 CINAHL 介紹請見[醫學文獻資料庫](medical-databases.md)。
-
-### 人文社會
-
-- [MLA International Bibliography \[EBSCOhost\]](https://research.lib.ncku.edu.tw/er/geter/DB000000236)
-- [LLBA \[ProQuest\]](https://research.lib.ncku.edu.tw/er/geter/DB000000216)
-- [Literature Online](https://research.lib.ncku.edu.tw/er/geter/DB000000218)
-- [Business Source Complete \[EBSCOhost\]](https://research.lib.ncku.edu.tw/er/geter/DB000000059)
-- [ERIC \[EBSCOhost\]](https://research.lib.ncku.edu.tw/er/geter/DB000000137)
-
-### 理工
-
-- [Compendex \[Ei Engineering Village 2\]](https://research.lib.ncku.edu.tw/er/search/db/?query_term=Compendex%20%5BEi%20Engineering%20Village%202%5D&query_field=ti&query_op=&match_type=&filter_term=DB&filter_field=type.raw&filter_op=term&searchbar=close)
-- [ACM Digital Library](https://research.lib.ncku.edu.tw/er/geter/DB000000009)
-- [IEEE Electronic Library (IEL)](https://research.lib.ncku.edu.tw/er/geter/DB000000165)
-
-### 引文 / 綜合
-
-- [Web of Science](https://research.lib.ncku.edu.tw/er/geter/DB000000298)
-- [Scopus](https://research.lib.ncku.edu.tw/er/geter/DB000000308)
-- [Academic Search Complete \[EBSCOhost\]](https://research.lib.ncku.edu.tw/er/geter/DB000000005)
-
-Web of Science 與 Scopus 介紹請見[引文資料庫](citation-databases.md)。
-
-### 中文
-
-- [台灣期刊論文索引](https://tpl.ncl.edu.tw/NclService/)
-- [華藝線上圖書館](https://www.airitilibrary.com/)
-- [中國期刊全文數據](http://cnki.sris.com.tw/kns55/brief/result.aspx?dbPrefix=CJFD)
-- [萬方數據](http://g.wanfangdata.com.hk/)
-
-查詢方式請見[中文文獻資料庫](chinese-databases.md)。
-
-更多資料庫：[成大電子資源查詢系統](https://research.lib.ncku.edu.tw/)
-
----
-
 ## 課程 {#sr-courses}
 
 每學期開課兩輪，每輪共10小時，可依自己的研究進度反覆學習。課程日期請見[課程報名網站](https://eap.lib.ncku.edu.tw/dbtrain/medclasses.php)。
