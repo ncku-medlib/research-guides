@@ -2,8 +2,6 @@
 title: Systematic Review
 ---
 
-[SR x EBM Happy SearchHen](https://sunfloraf-sketch.github.io/sr-search-toolkit/?lang=en)  PICO Strategy Builder | Syntax Converter | Proximity Builder | PubMed Light
-
 Systematic reviews are studies designed for the highest level of evidence in evidence-based medicine. They focus on specific healthcare problems and follow rigorous, systematic, and reproducible methods to reduce the possibility of research bias. Systematic reviews are a type of research method that attempts to formulate problems, search, filter, and evaluate single studies and also integrates the presentation of research evidence and provides clinical recommendations. Meta-analysis (MA) uses statistical methods to synthesize and summarize different research data and provide quantitative evidence.
 
 The medical library designs course materials by following the Cochrane Handbook, PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses), and other research guides to efficiently and comprehensively search for and manage literature papers, and promote the publication of high-quality studies. Two rounds of courses are offered each semester. Course content covers two topics and four units. A certificate of completion is awarded upon completion of the designated course. You can visit [SR website](https://sites.google.com/view/nckulib-sr-en) for more information.
