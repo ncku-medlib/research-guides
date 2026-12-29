@@ -26,7 +26,7 @@ Clarivate所發行的參考文獻管理軟體，具有匯入書目、自動下�
 - 原投稿A期刊要求的內文引用的前置需有空格，但改投B期刊為不需空格，如何處理？
 ![圖示：原投稿A期刊要求的內文引用的前置需有空格，但改投B期刊為不需空格，如何處理？](../../static/img/endnote-faq-1.webp)
 <details>
-<summary><strong>**答：** 透過EndNote Style編輯處理空格有無，會導致其他Word排版問題，因此並不建議。請參考以下說明：</strong></summary>
+<summary><strong>答：透過EndNote Style編輯處理空格有無，會導致其他Word排版問題，因此並不建議。請參考以下說明：</strong></summary>
 
 (1) 在Word的EN工具列，點選暫時移除套用EN格式，則內文引用暫時顯示如下圖黃標
 
