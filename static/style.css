@@ -63,6 +63,7 @@ h1,h2,h3,h4{line-height:1.35;text-wrap:balance}
 
 .stagebar{display:flex;gap:4px;overflow-x:auto;padding:0 max(12px,calc((100vw - 1376px)/2));background:#fff;border-top:1px solid var(--line);position:sticky;top:64px;z-index:9;scrollbar-width:none}
 .stagebar a{flex:none;display:flex;align-items:center;gap:8px;padding:13px 16px 10px;color:var(--soft);font-size:16px;font-weight:500;text-decoration:none;border-bottom:4px solid transparent}
+.stagebar>i{flex:none;align-self:center;width:2px;height:20px;margin:0 8px;background:#b9bdd6;border-radius:1px}
 .stagebar a .i{width:1.2em!important;height:1.2em!important;margin:0!important}
 .stagebar a:hover{color:var(--main)}.stagebar .on{color:var(--main);border-color:var(--main);font-weight:700}
 .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:0 32px;max-width:1400px;margin:0 auto;padding:28px 20px 64px}

@@ -162,7 +162,7 @@ ${cls === 'page' ? `<header class="bar">
 ${finder(ui)}
 ${switcher(lang, slug)}
 </header>` : ''}
-${cls === 'page' ? `<nav class="stagebar" aria-label="${esc(ui.stages)}">${groups(L).map(g => `<a href="${stageHref(lang, g)}"${g === cur ? ' class="on"' : ''}>${icon(g.page)}${esc(pages[lang][g.page].title)}</a>`).join('')}</nav>` : ''}
+${cls === 'page' ? `<nav class="stagebar" aria-label="${esc(ui.stages)}">${groups(L).map(g => `${g === L.faq ? '<i aria-hidden="true"></i>' : ''}<a href="${stageHref(lang, g)}"${g === cur ? ' class="on"' : ''}>${icon(g.page)}${esc(pages[lang][g.page].title)}</a>`).join('')}</nav>` : ''}
 ${main}
 <footer><p>${esc(L.org)}${contact(L.contact)}</p><a href="#top">${esc(ui.top)}</a></footer>
 <script src="search-index.js" defer></script>
