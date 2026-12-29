@@ -2,6 +2,7 @@
   "theme": "indigo",
   "flower": "mono",
   "cardOrder": [1, 3, 4, 2, 5, 6],
+  "hidden": ["sr-with-ai"],
   "analytics": {
     "enabled": false,
     "id": "G-DKETQN1J1J"
@@ -33,7 +34,6 @@
         "switchHome": "本頁沒有英文版，前往英文首頁",
         "stages": "研究階段",
         "top": "回頁首",
-        "all": "查看全部 {n} 項",
         "sections": "本頁分頁",
         "go": "搜尋"
       },
@@ -179,7 +179,6 @@
         "switchHome": "This page has no Chinese version. Go to the Chinese home page",
         "stages": "Research stages",
         "top": "Back to top",
-        "all": "View all {n}",
         "sections": "Page sections",
         "go": "Search"
       },

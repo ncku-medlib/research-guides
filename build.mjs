@@ -90,6 +90,7 @@ function load(lang, slug) {
 
 // ---------- 載入所有頁面 ----------
 const pages = {};
+for (const L of Object.values(site.languages)) for (const g of L.stages) g.items = g.items.filter(i => !site.hidden.includes(i));
 for (const [lang, L] of Object.entries(site.languages)) {
   pages[lang] = {};
   for (const g of [...L.stages, L.faq]) for (const s of [g.page, ...g.items]) {
@@ -97,7 +98,7 @@ for (const [lang, L] of Object.entries(site.languages)) {
   }
   for (const f of fs.readdirSync(`content/${lang}`)) {
     const s = f.replace(/\.md$/, '');
-    if (!pages[lang][s]) errors.push(`content/${lang}/${f} 沒有列在 site.json，不會出現在網站上`);
+    if (!pages[lang][s] && !site.hidden.includes(s)) errors.push(`content/${lang}/${f} 沒有列在 site.json，不會出現在網站上`);
   }
 }
 
@@ -261,11 +262,10 @@ function logo() {
 }
 
 function home(lang) {
-  const L = site.languages[lang], h = L.help, ui = L.ui, MAX = 5;
+  const L = site.languages[lang], h = L.help, ui = L.ui;
   if ([...site.cardOrder].sort().join() !== L.stages.map((_, i) => i + 1).join()) throw new Error('site.json 的 cardOrder 要剛好包含每個階段各一次');
   const card = (g, n) => {
-    const more = g.items.length > MAX;
-    return `<div class="card k${n}"><h2><a href="${stageHref(lang, g)}"><span class="tile">${icon(g.page)}</span>${esc(pages[lang][g.page].title)}</a></h2><ul>${g.items.slice(0, MAX).map(i => `<li>${link(lang, i)}</li>`).join('')}</ul>${more ? `<details class="all"><summary>${esc(ui.all.replace('{n}', g.items.length))}</summary><ul>${g.items.slice(MAX).map(i => `<li>${link(lang, i)}</li>`).join('')}</ul></details>` : ''}</div>`;
+    return `<div class="card k${n}"><h2><a href="${stageHref(lang, g)}"><span class="tile">${icon(g.page)}</span>${esc(pages[lang][g.page].title)}</a></h2><ul>${g.items.map(i => `<li>${link(lang, i)}</li>`).join('')}</ul></div>`;
   };
   return `<main id="main">
 <section class="hero"><div>
