@@ -1,6 +1,7 @@
 // 讀取 content/ 的 Markdown 與 site.json，輸出純靜態網站到 dist/。
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 import MarkdownIt from 'markdown-it';
 
 const site = JSON.parse(fs.readFileSync('site.json', 'utf8'));
@@ -239,7 +240,7 @@ function flower(lang) {
   const petals = L.stages.map((g, k) => {
     const t = pages[lang][g.page].title, lines = width(t) > 200 ? t.split(' ') : [t];
     const p = place(k, Math.max(...lines.map(width)), size + (lines.length - 1) * lh);
-    return `<a href="${stageHref(lang, g)}"><path class="p${k}" transform="rotate(${k * 60})" d="${d}"/><svg class="ic" x="${f(p.x - 52)}" y="${f(p.top - 15)}" width="104" height="104" viewBox="0 0 24 24">${PATHS[g.page]}</svg><text class="nm" font-size="${size}">${lines.map((s, i) => `<tspan x="${f(p.x)}" y="${f(p.top + 96 + size * 0.87 + i * lh)}">${esc(s)}</tspan>`).join('')}</text><circle cx="${f(p.no[0])}" cy="${f(p.no[1])}" r="24"/><text class="no" x="${f(p.no[0])}" y="${f(p.no[1] + 11)}">${k + 1}</text></a>`;
+    return `<a href="${stageHref(lang, g)}"><path class="r" transform="rotate(${k * 60})" d="${d}"/><path class="p${k}" transform="rotate(${k * 60})" d="${d}"/><svg class="ic" x="${f(p.x - 52)}" y="${f(p.top - 15)}" width="104" height="104" viewBox="0 0 24 24">${PATHS[g.page]}</svg><text class="nm" font-size="${size}">${lines.map((s, i) => `<tspan x="${f(p.x)}" y="${f(p.top + 96 + size * 0.87 + i * lh)}">${esc(s)}</tspan>`).join('')}</text><circle cx="${f(p.no[0])}" cy="${f(p.no[1])}" r="24"/><text class="no" x="${f(p.no[0])}" y="${f(p.no[1] + 11)}">${k + 1}</text></a>`;
   }).join('');
   const mid = L.ringTitle.map((s, i) => `<tspan x="0" dy="${i ? 44 : 0}">${esc(s)}</tspan>`).join('');
   return `<svg class="flower ${lang}" viewBox="-516 -492 1032 984" role="group" aria-label="${esc(L.ui.stages)}">${petals}<text class="mid" x="0" y="${L.ringTitle.length > 1 ? -8 : 16}">${mid}</text></svg>`;
@@ -300,6 +301,13 @@ for (const [f, html] of Object.entries(files)) {
 if (errors.length) { console.error([...new Set(errors)].map(e => '✗ ' + e).join('\n')); process.exit(1); }
 if (!checkOnly) {
   fs.rmSync('dist', { recursive: true, force: true });
+  // 樣式與程式加上版本號（內容一變就換），避免瀏覽器拿舊網頁配新樣式
+  const ver = s => createHash('sha256').update(s).digest('hex').slice(0, 8);
+  const css = ver(fs.readFileSync('static/style.css')), js = ver(fs.readFileSync('static/site.js'));
+  for (const f of Object.keys(files).filter(f => f.endsWith('.html'))) {
+    const index = files[`${f.split('/')[0]}/search-index.js`];
+    files[f] = files[f].replace('assets/style.css"', `assets/style.css?v=${css}"`).replace('assets/site.js"', `assets/site.js?v=${js}"`).replace('"search-index.js"', () => `"search-index.js?v=${ver(index)}"`);
+  }
   for (const [f, s] of Object.entries(files)) { fs.mkdirSync(path.dirname(`dist/${f}`), { recursive: true }); fs.writeFileSync(`dist/${f}`, s); }
   fs.cpSync('static', 'dist/assets', { recursive: true });
   fs.writeFileSync('dist/.nojekyll', '');
