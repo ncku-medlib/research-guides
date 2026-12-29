@@ -277,6 +277,7 @@ function home(lang) {
   };
   return `<main id="main">
 <section class="hero"><div>
+${lang === 'zh' ? `<p class="org">${esc(L.org)}</p>` : '' /* 英文標題已含館名 */}
 <h1>${esc(L.siteTitle)}</h1>
 ${L.intro ? `<p>${esc(L.intro)}</p>` : ''}
 ${finder(ui, true)}
