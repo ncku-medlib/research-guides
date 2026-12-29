@@ -114,7 +114,8 @@ const tail = (s, L) => { const c = [...s], z = c.pop(); return `${esc(c.join('')
 const contact = ({ phone, email } = {}) => [phone && esc(phone), email && `<a href="mailto:${esc(email)}">${esc(email)}</a>`].filter(Boolean).map(x => `<span>${x}</span>`).join('');
 const groups = L => [...L.stages, L.faq];
 // 沒有內文的階段不另做一頁，點階段直接到第一個主題
-const isEmptyStage = p => p.slug === p.group?.page && !p.html.trim();
+// 補充問答與工具（faq）底下有主題時也一樣，faq.md 的內容只用在首頁
+const isEmptyStage = p => p.slug === p.group?.page && (!p.html.trim() || (p.slug === 'faq' && p.group.items.length > 0));
 const stageHref = (lang, g) => `${isEmptyStage(pages[lang][g.page]) ? g.items.find(i => typeof i === 'string') : g.page}.html`;
 const link = (lang, it, cur) => {
   const L = site.languages[lang];
@@ -126,7 +127,7 @@ const link = (lang, it, cur) => {
 const switcher = (lang, slug) => {
   const other = lang === 'zh' ? 'en' : 'zh', { ui } = site.languages[lang], has = slug === 'index' || pages[other][slug];
   const label = esc(has ? ui.switchTo : `${ui.switchTo}: ${ui.switchHome}`);
-  return `<a class="lang" lang="${site.languages[other].htmlLang}" href="../${other}/${has ? slug : 'index'}.html" title="${label}" aria-label="${label}">${esc(ui.switchShort)}</a>`;
+  return `<a class="lang" lang="${site.languages[other].htmlLang}" href="../${other}/${!has ? 'index.html' : slug !== 'index' && isEmptyStage(pages[other][slug]) ? stageHref(other, pages[other][slug].group) : `${slug}.html`}" title="${label}" aria-label="${label}">${esc(ui.switchShort)}</a>`;
 };
 
 // 搜尋框：首頁放在主視覺中央（big），內頁放在頁首
@@ -197,8 +198,7 @@ function boxes(page, ui) {
 
 function inner(lang, page) {
   const L = site.languages[lang], ui = L.ui, g = page.group, isStage = page.slug === g.page;
-  // 補充問答與工具的首頁本身就是目錄，不再重複列左側選單
-  const side = g.items.length && !(isStage && g === L.faq);
+  const side = g.items.length;
   const b = boxes(page, ui);
   const asides = (L.asides || []).filter(a => a.pages === '*' || a.pages.includes(page.slug));
   const nav = b.heads.length > (b.tabbed ? 0 : 2) ? `<nav class="${b.tabbed ? 'tabs' : 'jump'}" aria-label="${esc(b.tabbed ? ui.sections : ui.onThisPage)}">${b.tabbed ? '' : `<b>${esc(ui.onThisPage)}</b>`}${b.heads.map((t, i) => `<a href="#${t.id}"${b.tabbed ? `${[...t.text].length < 8 || /^[\w@-]+$/.test(t.text) ? ' class="nb"' : ''} data-t="${esc(t.text)}"${i ? '' : ' aria-current="true"'}` : ''}>${esc(t.text)}</a>`).join('')}</nav>` : '';
@@ -283,7 +283,7 @@ ${finder(ui, true)}
 ${L.featured ? `<a class="feat" href="${esc(L.featured.url)}"${out}>${tail(L.featured.title, L)}</a>` : ''}
 </div>${flower(lang)}${switcher(lang, 'index')}</section>
 <section class="cards">${site.cardOrder.map(n => card(L.stages[n - 1], n - 1)).join('\n')}</section>
-<section class="more"><div class="box faq"><h2><a href="faq.html">${esc(pages[lang].faq.title)}</a></h2><div class="cols">${pages[lang].faq.html.replace(/<hr>/g, '').replace(/ id="[^"]*"/g, '').split(/(?=<h2)/).filter(strip).map(s => `<div>${s.replace(/<(\/?)h2/g, '<$1h3')}</div>`).join('')}</div></div>
+<section class="more"><div class="box faq"><h2><a href="${stageHref(lang, L.faq)}">${esc(pages[lang].faq.title)}</a></h2><div class="cols">${pages[lang].faq.html.replace(/<hr>/g, '').replace(/ id="[^"]*"/g, '').split(/(?=<h2)/).filter(strip).map(s => `<div>${s.replace(/<(\/?)h2/g, '<$1h3')}</div>`).join('')}</div></div>
 ${h ? `<div class="box faq"><h2>${esc(h.title)}</h2><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>` : ''}</section>
 </main>`;
 }
@@ -297,6 +297,8 @@ for (const [lang, L] of Object.entries(site.languages)) {
   files[`${lang}/search-index.js`] = `window.INDEX=${JSON.stringify(list.map(p => ({ u: `${p.slug}.html`, t: p.title, g: pages[lang][p.group.page].title, h: p.toc.map(x => [x.id, x.text, strip(p.html.slice(0, p.html.indexOf(` id="${x.id}"`)).replace(/<[^<>]*$/, '')).length]), x: p.text }))).replace(/</g, '\\u003c')};`;
 }
 files['index.html'] = `<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><title>${esc(site.languages.zh.siteTitle)}</title><meta http-equiv="refresh" content="0;url=zh/index.html"><a href="zh/index.html">中文</a> <a href="en/index.html">English</a></html>`;
+// 補充問答與工具原本的目錄頁：舊網址自動轉到第一個主題
+for (const [lang, L] of Object.entries(site.languages)) if (isEmptyStage(pages[lang].faq)) files[`${lang}/faq.html`] = `<!doctype html><meta charset="utf-8"><title>${esc(pages[lang].faq.title)}</title><meta http-equiv="refresh" content="0;url=${stageHref(lang, L.faq)}"><a href="${stageHref(lang, L.faq)}">${esc(pages[lang].faq.title)}</a>`;
 
 files['assets/logo.svg'] = logo();
 
