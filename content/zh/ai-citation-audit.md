@@ -39,6 +39,8 @@ AI 回答附了出處，不代表出處真的支持那句話。這個工具是�
 
 各平台的選單名稱與適用方案可能調整，請以平台當下的畫面為準。
 
+操作畫面請見[圖解簡報 (PDF)](../../static/files/AI_Skill_citation_audit_slides.pdf)。
+
 ### 使用方式
 
 1. 按對話框的「＋」> 外掛程式，選「ai-answer-citation-audit」。

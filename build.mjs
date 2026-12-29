@@ -77,7 +77,7 @@ function load(lang, slug) {
     if (isExternal(u)) return `<a href="${u}" target="_blank" rel="noopener"`;
     // static/files 裡的檔案：PDF 另開視窗，其他直接下載
     const s = u.match(/^(?:\.\.\/)*static\/(.+)$/);
-    if (s) return `<a href="../assets/${s[1]}"${/\.pdf$/i.test(u) ? ' target="_blank" rel="noopener"' : ' download'}`;
+    if (s) return `<a href="../assets/${s[1]}" data-goatcounter-click="download/${s[1].split('/').pop()}"${/\.pdf$/i.test(u) ? ' target="_blank" rel="noopener"' : ' download'}`;
     const m = u.match(/^([\w-]+)\.md(#.*)?$/);
     return m ? `<a href="${m[1]}.html${m[2] || ''}"` : all;
   });
@@ -157,6 +157,7 @@ ${has ? `<link rel="alternate" hreflang="${site.languages[other].htmlLang}" href
 <script>document.documentElement.classList.add('js')</script>
 ${a.enabled ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${a.id}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${a.id}')</script>` : ''}
+${site.goatcounter ? `<script data-goatcounter="https://${esc(site.goatcounter)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>` : ''}
 </head>
 <body class="${cls}" id="top">
 <a class="skip" href="#main">${esc(ui.skip)}</a>
