@@ -115,6 +115,13 @@ const link = (lang, it, cur) => {
   return `<a href="${it}.html"${it === cur ? ' aria-current="page"' : ''}>${esc(pages[lang][it]?.title ?? it)}</a>`;
 };
 
+// 語言切換方塊：首頁放在主視覺右上角，內頁放在頁首
+const switcher = (lang, slug) => {
+  const other = lang === 'zh' ? 'en' : 'zh', { ui } = site.languages[lang], has = slug === 'index' || pages[other][slug];
+  const label = esc(has ? ui.switchTo : `${ui.switchTo}: ${ui.switchHome}`);
+  return `<a class="lang" lang="${site.languages[other].htmlLang}" href="../${other}/${has ? slug : 'index'}.html" title="${label}" aria-label="${label}">${esc(ui.switchShort)}</a>`;
+};
+
 // 搜尋框：首頁放在主視覺中央（big），內頁放在頁首
 const finder = (ui, big) => `<div class="find${big ? ' big' : ''}" role="search">${icon('find')}
 <label class="sr" for="q">${esc(ui.search)}</label>
@@ -146,11 +153,11 @@ ${a.enabled ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${
 </head>
 <body class="${cls}" id="top">
 <a class="skip" href="#main">${esc(ui.skip)}</a>
-<header class="bar">
-${cls === 'page' ? `<a class="brand" href="index.html"><img src="../assets/logo.svg" alt="" width="48" height="48"><span><b>${esc(L.siteTitle)}</b><small>${esc(L.org)}</small></span></a>
-${finder(ui)}` : ''}
-<a class="lang" lang="${site.languages[other].htmlLang}" href="../${other}/${has ? slug : 'index'}.html"${has ? '' : ` title="${esc(ui.switchHome)}" aria-label="${esc(ui.switchTo)}: ${esc(ui.switchHome)}"`}>${esc(ui.switchTo)}</a>
-</header>
+${cls === 'page' ? `<header class="bar">
+<a class="brand" href="index.html"><img src="../assets/logo.svg" alt="" width="48" height="48"><span><b>${esc(L.siteTitle)}</b><small>${esc(L.org)}</small></span></a>
+${finder(ui)}
+${switcher(lang, slug)}
+</header>` : ''}
 ${cls === 'page' ? `<nav class="stagebar" aria-label="${esc(ui.stages)}">${groups(L).map(g => `<a href="${stageHref(lang, g)}"${g === cur ? ' class="on"' : ''}>${icon(g.page)}${esc(pages[lang][g.page].title)}</a>`).join('')}</nav>` : ''}
 ${main}
 <footer><p>${esc(L.org)}</p><a href="#top">${esc(ui.top)}</a></footer>
@@ -258,7 +265,7 @@ function home(lang) {
 ${L.intro ? `<p>${esc(L.intro)}</p>` : ''}
 ${finder(ui, true)}
 ${L.featured ? `<a class="feat" href="${esc(L.featured.url)}"${out}>${tail(L.featured.title, L)}</a>` : ''}
-</div>${flower(lang)}</section>
+</div>${flower(lang)}${switcher(lang, 'index')}</section>
 <section class="cards">${L.stages.map(card).join('\n')}</section>
 <section class="more"><div class="box faq"><h2><a href="faq.html">${esc(pages[lang].faq.title)}</a></h2><div class="cols">${pages[lang].faq.html.replace(/<hr>/g, '').replace(/ id="[^"]*"/g, '').split(/(?=<h2)/).filter(strip).map(s => `<div>${s.replace(/<(\/?)h2/g, '<$1h3')}</div>`).join('')}</div></div>
 ${h ? `<div class="box"><h2>${esc(h.title)}</h2><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div><div class="help"><h2>${esc(h.contactTitle)}</h2><p>${esc(h.contact)}</p></div>` : ''}</section>
