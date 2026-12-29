@@ -46,6 +46,6 @@
 
 ## 流量統計
 
-使用統計用 GoatCounter：把網站代碼（`代碼.goatcounter.com` 的前段）填進 `site.json` 的 `goatcounter` 就會啟用，檔案下載次數也會一起記錄；留空就不統計。
+使用統計用 GoatCounter：把網站代碼（`代碼.goatcounter.com` 的前段）填進 `site.json` 的 `goatcounter` 就會啟用，檔案下載和切換頁籤的次數也會一起記錄；留空就不統計。
 
 原站的 GA4 代碼保留在 `site.json`，目前關閉。正式上線時把 `enabled` 改成 `true`。

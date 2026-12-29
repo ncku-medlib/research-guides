@@ -66,7 +66,13 @@
     if (target.tagName !== 'H2') target.scrollIntoView();
   };
   const fromHash = () => show(decodeURIComponent(location.hash.slice(1)));
-  tabs.forEach(t => t.addEventListener('click', e => { e.preventDefault(); history.pushState(null, '', t.hash); keep(() => show(decodeURIComponent(t.hash.slice(1)), true)); }));
+  // 使用統計：點選頁籤時記一筆，例如「頁籤/zh/systematic-review/課程」
+  const count = t => {
+    if (t.hasAttribute('aria-current')) return;
+    const page = location.pathname.split('/').slice(-2).join('/').replace('.html', '');
+    window.goatcounter?.count?.({ path: `頁籤/${page}/${t.dataset.t}`, title: `${document.querySelector('h1').textContent}：${t.dataset.t}`, event: true });
+  };
+  tabs.forEach(t => t.addEventListener('click', e => { e.preventDefault(); count(t); history.pushState(null, '', t.hash); keep(() => show(decodeURIComponent(t.hash.slice(1)), true)); }));
   addEventListener('hashchange', fromHash);
   addEventListener('popstate', () => (location.hash ? fromHash() : secs[0] && show(secs[0].dataset.sec)));
   fromHash();
