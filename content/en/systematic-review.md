@@ -65,10 +65,54 @@ Note 2. Controlled vocabulary: <span class="orange">Emtree in orange</span> | <s
 <tr><td>nurse*<br>doctor*<br>physician*<br>clinician*<br>surgeon*<br>resident*<br>intern*<br>clerk*<br>pharmacist*<br>……<br>……<br><br>&emsp;or<br><br>((nursing<br>health*<br>hospital*<br>medical<br>pharma*<br>paramedical<br>……<br>……)<br>&emsp;Adjacent to 5 word<br>(staff*<br>employee*<br>officer*<br>personnel*<br>practitioner*<br>profess*<br>provider*<br>specialist*<br>worker*<br>assistant*))</td><td><span class="orange">health care personnel</span><br><br><br><span class="red">Health Personnel</span></td></tr>
 </table>
 
-## Topic 2: Management for PRISMA Flow Diagram {#topic-2-management-for-prisma-flow-diagr}
+## Topic 2: PRISMA Flow Diagram {#topic-2-management-for-prisma-flow-diagr}
 
 This course shows ways to use Endnote, Rayyan, and etc. in systematic reviews by following the [PRISMA Flow Diagram](https://www.prisma-statement.org/prisma-2020-flow-diagram) to manage literature screening process, including editing preferences, excluding duplicates, sorting article correlation and merging the EndNote Libraries of at least two Review Authors for abstract and full-text screening.
 
 - [EndNote](https://research.lib.ncku.edu.tw/er/geter/DB000000563): In the processes of systematic review, how to managing result screening process with Endnote-assisted PRISMA clearly to manage literature screening process, including editing preferences to excluding duplicates and merging the EndNote Libraries of two Review Authors for abstract and full-text screening to reach consensus in both steps.
 - <strong> Screening Templates:</strong> [Two Review Authors](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E9%9B%99%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) <strong>|</strong> [Single Review Author](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E5%96%AE%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) (Please upzip the file fist, you will see groups.)
 - [Rayyan](https://www.rayyan.ai/): An online collaboration website for SR result screening process
+
+## Resources & Tools {#sr-resources}
+
+### Related Guides
+
+- [Campbell Collaboration](https://campbellcollaboration.org/)
+- [EPPI-Centre](https://eppi.ioe.ac.uk/cms/)
+- [Himmelfarb Health Sciences Library - Systematic Review](https://guides.himmelfarb.gwu.edu/c.php?g=27797&p=170446)
+- [McGill Library - Systematic Review](https://libraryguides.mcgill.ca/knowledge-syntheses/home)
+- [University of South Australia - Systematic Review](https://guides.library.unisa.edu.au/c.php?g=524373&p=6337522)
+
+### Handbooks / Standards
+
+- [PRISMA Statement](https://www.prisma-statement.org/)
+- [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook/current)
+- [Cochrane MECIR](https://community.cochrane.org/mecir-manual)
+
+### Study Design Filters {#sr-filters}
+
+- Measurement instruments: [COSMIN](https://www.cosmin.nl/tools/pubmed-search-filters/)
+- Other study designs: see [Study Design Filters](#study-design-filters) under Topic 1
+
+## Courses {#sr-courses}
+
+Two rounds of courses are offered each semester, 10 hours per round. You are welcome to rejoin courses based on your research progress. For course dates, please see the [course registration website](https://eap.lib.ncku.edu.tw/dbtrain/en/medclasses.php).
+
+### Course Units
+
+| Unit | Content | Hours |
+|---|---|---|
+| SR0 | Literature Search & Databases for Beginners (online) | 2 |
+| **SR1a** (core) | Introduction to Systematic Review & Search Methods, in separate medical and non-medical classes | 3 |
+| **SR1b** (core) | Hands-on Practice & Consultation (prerequisite: SR1a) | 2 |
+| SR2 | Rayyan / EndNote for PRISMA Flow Diagram of Study Selection | 3 |
+
+SR0 is online. All other units are held in the Medical Library Computer Room (1F). A class will be canceled if fewer than 5 participants register.
+
+### Certificate
+
+Complete the core courses SR1a and SR1b (5 hours in total) within one year to apply for a certificate.
+
+### Online Learning
+
+- [Online Course](https://ge.ncku.edu.tw/course/view.php?id=2494)
