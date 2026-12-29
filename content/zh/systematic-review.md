@@ -202,3 +202,31 @@ Web of Science 與 Scopus 介紹請見[引文資料庫](citation-databases.md)�
 查詢方式請見[中文文獻資料庫](chinese-databases.md)。
 
 更多資料庫：[成大電子資源查詢系統](https://research.lib.ncku.edu.tw/)
+
+---
+
+## 課程 {#sr-courses}
+
+每學期開課兩輪，每輪共10小時，可依自己的研究進度反覆學習。課程日期請見[課程報名網站](https://eap.lib.ncku.edu.tw/dbtrain/medclasses.php)。
+
+### 課程單元
+
+| 單元 | 內容 | <span class="nb">小時</span> |
+|---|---|---|
+| SR0 | 資訊力暖身操：檢索技巧與資料庫簡介 (線上課程) | 2 |
+| **SR1a** (核心課程) | 系統性回顧簡介與搜尋方法，分醫學、非醫學兩班 | 3 |
+| **SR1b** (核心課程) | 搜尋實作與諮詢 (需參加過SR1a) | 2 |
+| SR2 | Rayyan / EndNote 輔助PRISMA文獻篩選流程管理 | 3 |
+
+SR0為線上課程，其餘單元在醫分館電腦教室上課。報名人數若不足5人，將通知取消開課。
+
+### 研習證書
+
+一年內出席SR1a與SR1b核心課程 (共5小時)，即可申請。
+
+### 線上自學
+
+課程錄影與教材放在育才網，登入並加入課程後即可觀看 (限成功大學與成大醫院)：
+
+- [主題一：文獻搜尋方法](https://ge.ncku.edu.tw/course/view.php?id=3030#section-2)
+- [主題二：PRISMA文獻篩選流程管理](https://ge.ncku.edu.tw/course/view.php?id=3030#section-4)

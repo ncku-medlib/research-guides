@@ -193,7 +193,7 @@ function inner(lang, page) {
   const L = site.languages[lang], ui = L.ui, g = page.group, isStage = page.slug === g.page;
   const b = boxes(page, ui);
   const asides = (L.asides || []).filter(a => a.pages === '*' || a.pages.includes(page.slug));
-  const nav = b.heads.length ? `<nav class="${b.tabbed ? 'tabs' : 'jump'}" aria-label="${esc(b.tabbed ? ui.sections : ui.onThisPage)}">${b.tabbed ? '' : `<b>${esc(ui.onThisPage)}</b>`}${b.heads.map((t, i) => `<a href="#${t.id}"${b.tabbed ? ` data-t="${esc(t.text)}"${i ? '' : ' aria-current="true"'}` : ''}>${esc(t.text)}</a>`).join('')}</nav>` : '';
+  const nav = b.heads.length ? `<nav class="${b.tabbed ? 'tabs' : 'jump'}" aria-label="${esc(b.tabbed ? ui.sections : ui.onThisPage)}">${b.tabbed ? '' : `<b>${esc(ui.onThisPage)}</b>`}${b.heads.map((t, i) => `<a href="#${t.id}"${b.tabbed ? `${[...t.text].length < 8 || /^[\w@-]+$/.test(t.text) ? ' class="nb"' : ''} data-t="${esc(t.text)}"${i ? '' : ' aria-current="true"'}` : ''}>${esc(t.text)}</a>`).join('')}</nav>` : '';
   return `<div class="wrap${asides.length ? ' has-aside' : ''}${g.items.length ? '' : ' no-side'}">
 ${g.items.length ? `<details class="side"${isStage ? ' data-open' : ''}><summary>${esc(ui.inThisStage)}</summary><nav aria-label="${esc(ui.inThisStage)}"><ul>${g.items.map(i => `<li>${link(lang, i, page.slug)}</li>`).join('')}</ul></nav></details>` : ''}
 <main id="main">
