@@ -22,7 +22,6 @@ Clarivate所發行的參考文獻管理軟體，具有匯入書目、自動下�
   \[Mac\]  Applications: EndNote 2025: Terms
 - [EndNote 找全文](full-text.md#endnote-find-full-text)
 - <strong>EndNote for GenAI 摘要快速對接引用:</strong> [講義](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote%20for%20AI%20Citations.pdf) <strong>|</strong> [講義+練習檔](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote%20for%20AI%20Citations.zip) <strong>|</strong> [育才網錄影](https://ge.ncku.edu.tw/mod/hvp/view.php?id=26410)
-- 其他: [補充練習與FAQ](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote_%E8%A3%9C%E5%85%85%E7%B7%B4%E7%BF%92%E8%88%87FAQ.pdf)  |  [文獻篩選流程管理](systematic-review.md#s-9db5a970)
 - 原投稿A期刊要求的內文引用的前置需有空格，但改投B期刊為不需空格，如何處理？
 ![圖示：原投稿A期刊要求的內文引用的前置需有空格，但改投B期刊為不需空格，如何處理？](../../static/img/endnote-faq-1.webp)
 <details>
@@ -52,6 +51,7 @@ Clarivate所發行的參考文獻管理軟體，具有匯入書目、自動下�
 ![圖示：點選Word的EN工具列 Update Citations and Bibliography恢復套用之B刊格式](../../static/img/endnote-faq-4.webp)
 
 </details>
+- 其他: [補充練習與FAQ](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EndNote_%E8%A3%9C%E5%85%85%E7%B7%B4%E7%BF%92%E8%88%87FAQ.pdf)  |  [文獻篩選流程管理](systematic-review.md#s-9db5a970)
 
 ## EndNote Styles {#endnote-styles}
 
