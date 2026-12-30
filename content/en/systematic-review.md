@@ -1,7 +1,6 @@
 ---
 title: Systematic Review
 ---
-
 Systematic reviews are studies designed for the highest level of evidence in evidence-based medicine. They focus on specific healthcare problems and follow rigorous, systematic, and reproducible methods to reduce the possibility of research bias. Systematic reviews are a type of research method that attempts to formulate problems, search, filter, and evaluate single studies and also integrates the presentation of research evidence and provides clinical recommendations. Meta-analysis (MA) uses statistical methods to synthesize and summarize different research data and provide quantitative evidence.
 
 The medical library designs course materials by following the Cochrane Handbook, PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses), and other research guides to efficiently and comprehensively search for and manage literature papers, and promote the publication of high-quality studies. Two rounds of courses are offered each semester. Course content covers two topics and four units. A certificate of completion is awarded upon completion of the designated course.
@@ -68,7 +67,7 @@ Note 2. Controlled vocabulary: <span class="orange">Emtree in orange</span> | <s
 This course shows ways to use Endnote, Rayyan, and etc. in systematic reviews by following the [PRISMA Flow Diagram](https://www.prisma-statement.org/prisma-2020-flow-diagram) to manage literature screening process, including editing preferences, excluding duplicates, sorting article correlation and merging the EndNote Libraries of at least two Review Authors for abstract and full-text screening.
 
 - [EndNote](https://research.lib.ncku.edu.tw/er/geter/DB000000563): In the processes of systematic review, how to managing result screening process with Endnote-assisted PRISMA clearly to manage literature screening process, including editing preferences to excluding duplicates and merging the EndNote Libraries of two Review Authors for abstract and full-text screening to reach consensus in both steps.
-- <strong> Screening Templates:</strong> [Two Review Authors](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E9%9B%99%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) <strong>|</strong> [Single Review Author](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E5%96%AE%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) (Please upzip the file fist, you will see groups.)
+-- <strong> Screening Templates:</strong> [Two Review Authors](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E9%9B%99%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) <strong>|</strong> [Single Review Author](https://medlib.lib.ncku.edu.tw/medlib/about/coursedoc/view.php?name=EN%20for%20SR%20%E5%96%AE%E4%BA%BA%E7%AF%A9%E9%81%B8%E6%A8%A3%E6%9D%BF.zip) (Please upzip the file fist, you will see groups.)
 - [Rayyan](https://www.rayyan.ai/): An online collaboration website for SR result screening process
 
 ## FAQ {#sr-faq}
