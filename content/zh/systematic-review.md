@@ -80,7 +80,7 @@ title: 系統性回顧研究
 
 - **研究計畫註冊**
 
-1. <strong>SR的研究計畫 (protocol) 可以在哪裡註冊？</strong>
+1. <strong>我的SR研究可以在哪裡進行註冊？</strong>
 
    <details>
    <summary>點開我看答案</summary>
