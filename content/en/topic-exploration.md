@@ -30,12 +30,12 @@ Scopus and Web of Science can analyze search results and produce graphs. Taking 
 
 Step 1. Search for articles in the database
 
-![Screenshot: Step 1. Search for articles in the database](../../static/img/topic-exploration-10.webp)
+![Screenshot: Step 1. Search for articles in the database](../../static/img/wos-title-search-en.webp)
 
 Step 2. Click on "Analyze Results”
 
-![Screenshot: Step 2. Click on "Analyze Results”](../../static/img/topic-exploration-11.webp)
+![Screenshot: Step 2. Click on "Analyze Results”](../../static/img/wos-title-results-en.webp)
 
-Step 3. Click on "Publication Years", choose "Bar Graph" from the drop-down menu of Visualization, and select Number of Result: 25. Bar graph)
+Step 3. Click on "Publication Years", choose "Bar Chart" from the drop-down menu of Visualization, and select Number of results: 25.
 
-![Screenshot: Step 3. Click on "Publication Years", choose "Bar Graph" fro](../../static/img/topic-exploration-12.webp)
+![Screenshot: Step 3. Click on "Publication Years", choose "Bar Chart"](../../static/img/wos-title-analyze-en.webp)
